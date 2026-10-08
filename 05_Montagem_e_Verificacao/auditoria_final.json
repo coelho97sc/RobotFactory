@@ -1,0 +1,255 @@
+{
+  "whitelist_exata": true,
+  "numero_pecas": 34,
+  "malhas_ensaio": [
+    {
+      "ficheiro": "Teste_Cubo_DD_folga_0p15.stl",
+      "fechada": true,
+      "orientacao_consistente": true,
+      "solidos": 1,
+      "volume_mm3": 4085.3334847288584
+    },
+    {
+      "ficheiro": "Teste_Cubo_DD_folga_0p25.stl",
+      "fechada": true,
+      "orientacao_consistente": true,
+      "solidos": 1,
+      "volume_mm3": 4075.5933360657327
+    },
+    {
+      "ficheiro": "Teste_Cubo_DD_folga_0p35.stl",
+      "fechada": true,
+      "orientacao_consistente": true,
+      "solidos": 1,
+      "volume_mm3": 4065.6636042308514
+    },
+    {
+      "ficheiro": "Teste_Furos_e_Porcas_M3.stl",
+      "fechada": true,
+      "orientacao_consistente": true,
+      "solidos": 1,
+      "volume_mm3": 5544.119688663348
+    }
+  ],
+  "STEP": {
+    "valido": true,
+    "numero_solidos": 34,
+    "volume_mm3": 642957.6930404104
+  },
+  "dimensoes_exportadas": [
+    {
+      "peca": "01_Chassis",
+      "erro_max_mm": 0.013322222963100039,
+      "passa_0p15mm": true,
+      "zmin_mm": 1.0000006511745596e-07
+    },
+    {
+      "peca": "02_Deck_Servico",
+      "erro_max_mm": 0.005837173131123308,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "03_Suporte_Motor_Direito",
+      "erro_max_mm": 0.004475114225527932,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "03_Suporte_Motor_Esquerdo",
+      "erro_max_mm": 0.004475114225527932,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "05_Guia_Linha_Frente",
+      "erro_max_mm": 0.0007610651180911532,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "05_Guia_Linha_Tras",
+      "erro_max_mm": 0.0007610651180911532,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "06_Portasensor_45_Frente",
+      "erro_max_mm": 0.002553960808469924,
+      "passa_0p15mm": true,
+      "zmin_mm": 1.4210854715202004e-14
+    },
+    {
+      "peca": "06_Portasensor_45_Tras",
+      "erro_max_mm": 0.0025539608084734766,
+      "passa_0p15mm": true,
+      "zmin_mm": 1.3951096815333422e-14
+    },
+    {
+      "peca": "07_Suporte_Eletroiman",
+      "erro_max_mm": 0.0010102760298096314,
+      "passa_0p15mm": true,
+      "zmin_mm": -5.104783287668746e-16
+    },
+    {
+      "peca": "08_Suporte_HC_SR04",
+      "erro_max_mm": 0.0007610651180627315,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "09_Bandeja_Bateria",
+      "erro_max_mm": 0.002538499506826497,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "10_Suporte_Pico_Shield",
+      "erro_max_mm": 0.002835836761155619,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "11A_Bandeja_Buck_Motores",
+      "erro_max_mm": 0.0028358367611689417,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.667724659411637e-16
+    },
+    {
+      "peca": "11B_Bandeja_Buck_5V",
+      "erro_max_mm": 0.0028358367611618363,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.667724659411637e-16
+    },
+    {
+      "peca": "11C_Bandeja_Boost_12V",
+      "erro_max_mm": 0.0028358367611689417,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.667724659411637e-16
+    },
+    {
+      "peca": "11D_Bandeja_MOSFET_Diodo",
+      "erro_max_mm": 0.00283583676115029,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.667724659411637e-16
+    },
+    {
+      "peca": "11E_Bandeja_Distribuicao",
+      "erro_max_mm": 0.0028327804286600866,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.667724659411637e-16
+    },
+    {
+      "peca": "12_Suporte_MDD3A",
+      "erro_max_mm": 0.0028358367611520663,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "13_Bandeja_Interface_ADC",
+      "erro_max_mm": 0.0028358367611538426,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.667724659411637e-16
+    },
+    {
+      "peca": "14_Suporte_Microswitch_Direito",
+      "erro_max_mm": 0.000761065118050297,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "14_Suporte_Microswitch_Esquerdo",
+      "erro_max_mm": 0.000761065118050297,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "15_Patim",
+      "erro_max_mm": 0.005745026918368978,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "16_Espacador_01",
+      "erro_max_mm": 0.0040283094484721005,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "16_Espacador_02",
+      "erro_max_mm": 0.0040283094484721005,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "16_Espacador_03",
+      "erro_max_mm": 0.0040283094484721005,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "16_Espacador_04",
+      "erro_max_mm": 0.0040283094484721005,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "17_Painel_Interruptor_Fusivel",
+      "erro_max_mm": 0.0026856062990070484,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "18_Bandeja_Buzzer",
+      "erro_max_mm": 0.0028327804286547575,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.667724659411637e-16
+    },
+    {
+      "peca": "19_Suporte_VS1838B",
+      "erro_max_mm": 0.0007610651180485206,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "20_Passa_Cabos_Duplo_1",
+      "erro_max_mm": 0.003466341543322926,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "20_Passa_Cabos_Duplo_2",
+      "erro_max_mm": 0.0034663415434987854,
+      "passa_0p15mm": true,
+      "zmin_mm": 0.0
+    },
+    {
+      "peca": "21_Carcaca_Tampa",
+      "erro_max_mm": 0.00423069917801655,
+      "passa_0p15mm": true,
+      "zmin_mm": -6.112874255887531e-16
+    },
+    {
+      "peca": "22_Roda_Direita",
+      "erro_max_mm": 0.030437334090493096,
+      "passa_0p15mm": true,
+      "zmin_mm": 6.6621830631158254e-15
+    },
+    {
+      "peca": "22_Roda_Esquerda",
+      "erro_max_mm": 0.030437334090450463,
+      "passa_0p15mm": true,
+      "zmin_mm": -3.774336037801326e-15
+    }
+  ],
+  "versoes": {
+    "cadquery": "2.8.0",
+    "trimesh": "5.1.1",
+    "numpy": "2.5.3",
+    "matplotlib": "3.11.2"
+  },
+  "copias_originais": {
+    "ficheiros": 94,
+    "diferentes_da_origem": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "revisao": "V2-PROVISORIA-ENCAIXES-PENDENTES",
+  "unidade": "mm",
+  "impressora": {"modelo": "Bambu Lab A1", "volume": [256,256,256], "bico": 0.4, "camada": 0.2, "material": "PETG", "brim": 5},
+  "chassis": {"comprimento": 206, "largura": 160, "z": 58, "espessura": 4, "raio_canto": 8},
+  "motor": {"comprimento": 70, "largura": 22.5, "altura": 38, "x": -32, "y": 66, "z": 17, "eixo_offset_x": 18, "eixo_z": 36, "eixo_comprimento": 18, "eixo_diametro": 5.5, "eixo_entre_planos": 3.7, "estado": "PROVISORIO: medir cada TT e eixo DD"},
+  "rodas": {"diametro_impresso": 68, "diametro_com_borracha": 72, "largura": 14, "y_interior": 84, "cubo_altura": 24, "encaixe_profundidade": 12, "folga_diametral": 0.25},
+  "bateria": {"comprimento": 75, "largura": 42, "altura": 24, "x": 12, "z": 18, "estado": "PROVISORIO: incluir protecao e fios"},
+  "linha": {"comprimento_y": 78, "largura_x": 18, "pcb": 1.6, "altura_componentes": 4, "furos_passo_y": 25.5, "furos_offset_x_ativo": 7.2, "centro_pcb_offset_x_ativo": 4, "furos_diametro": 3, "x": 112, "altura_face_ativa": 17, "angulo": 45, "curso_altura": 8, "estado": "78x18 e D3 nominais Waveshare; simetria de furos e offset em relacao a face ativa PROVISORIOS"},
+  "shield": {"largura": 56, "comprimento": 56, "furos_x": 49, "furos_y": 49, "diametro_furo": 2.4, "estado": "56x56 nominal; furos, alturas, orientacao e fichas PROVISORIOS"},
+  "pico": {"comprimento": 51, "largura": 21, "pcb": 1, "estado": "51x21 confirmado fabricante, pilha de headers provisoria"},
+  "mdd3a": {"comprimento": 48.26, "largura": 41.66, "furos_x": 43.18, "furos_y": 36.58, "altura": 15, "estado": "planta e furos desenho fabricante; altura/fichas provisoria"},
+  "conversores": {"comprimento": 60, "largura": 32, "altura": 20, "estado": "PROVISORIO; tres bandejas independentes"},
+  "interface_adc": {"comprimento": 54, "largura": 36, "altura": 18, "estado": "PROVISORIO; MCP3008 + GP26/GP27, pinagem por fechar"},
+  "magneto": {"diametro": 20, "comprimento": 15, "z": 25, "face_x": 153, "rosca": "M4 provisoria", "curso_vertical": 14, "estado": "P20/15: confirmar rosca/profundidade/saida cabo e chapa da caixa"},
+  "hc_sr04": {"largura_y": 45, "altura_z": 20, "profundidade": 15, "furos_y": 40, "furos_z": 15, "diametro_furo": 2.2, "estado": "PROVISORIO: confirmar variante"},
+  "fixacoes": {"m3_passagem": 3.4, "m3_porcas_chave": 5.7, "m3_porcas_altura": 2.6, "m2_passagem": 2.4, "m2_porcas_chave": 4.4, "m2_porcas_altura": 1.8},
+  "tolerancias": {"folga_geral": 0.6, "folga_pcb": 1, "isolamento_pcb_z": 4, "folga_roda": 3},
+  "deck": {"z": 104, "espessura": 4, "comprimento": 196, "largura": 148},
+  "tampa": {"altura": 40, "parede": 2.4},
+  "regulamento": {"limite_robo": [300,300,300], "abertura_nominal": 130, "tolerancia_arena": 0.05, "caixa": [60,90,65], "chapa": [80,20], "altura_centro_chapa": null, "massa_caixa": null}
+}

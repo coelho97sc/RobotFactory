@@ -1,0 +1,23 @@
+RobotFactory Pico
+Copyright 2026 Simão e António
+
+This project is made available under the CERN Open Hardware Licence
+Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0).
+
+Source location:
+https://github.com/coelho26101009-source/RobotFactory
+
+The Covered Source consists of the original CAD source, parameters,
+generated mechanical design files, documentation and original project
+visualisations present in this repository, unless a file explicitly states
+otherwise.
+
+Third-party product names, trademarks and external documentation remain the
+property of their respective owners. References to Raspberry Pi, Seeed Studio,
+Waveshare, Cytron, Bambu Lab and Robot@Factory do not imply endorsement or
+affiliation. Competition rules and third-party technical drawings linked from
+the documentation are not relicensed as part of the Covered Source.
+
+This is a provisional prototype. It is supplied without warranty. Confirm all
+dimensions, electrical ratings, thermal behaviour, mechanical strength and
+competition compliance before manufacture or use.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se utilizares este projeto, cita-o através destes metadados."
+title: "RobotFactory Pico"
+type: software
+version: "0.2.0-prototype"
+date-released: 2026-10-08
+authors:
+  - name: "Simão"
+  - name: "António"
+repository-code: "https://github.com/coelho26101009-source/RobotFactory"
+license: CERN-OHL-S-2.0
+abstract: "Estrutura mecânica paramétrica e imprimível em 3D para um robô Robot@Factory Lite, com dois sensores de linha inclinados a 45 graus."
+keywords:
+  - open-hardware
+  - robotics
+  - cad
+  - 3d-printing
+  - robotfactory

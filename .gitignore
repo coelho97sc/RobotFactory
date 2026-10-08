@@ -1,0 +1,25 @@
+# Arquivo local e material privado/terceiro
+/00_Originais/
+/01_Referencias_e_Medidas/RaF_Lite_2026_Rules.pdf
+/01_Referencias_e_Medidas/ORIGENS_E_COPIAS_SHA256.csv
+/01_Referencias_e_Medidas/Waveshare_Tracker_dimensoes_oficial.jpg
+
+# Derivados de visualização usados internamente pelo Blender
+/04_Visualizacao/Malhas_Apenas_Visualizacao/
+
+# Pacotes, backups e temporários
+/*.zip
+*.blend1
+*.tmp
+*.bak
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema operativo/editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

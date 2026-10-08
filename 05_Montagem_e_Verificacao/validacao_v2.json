@@ -1,0 +1,2914 @@
+{
+  "estado": "PROVISORIO_NAO_LIBERADO_PARA_IMPRESSAO_DEFINITIVA",
+  "meshes": [
+    {
+      "name": "01_Chassis",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 129465.30020855587,
+      "erro_volume_relativo": 1.0122994135165846e-05,
+      "dimensoes_mm": [
+        206.0,
+        160.0,
+        6.999999899999935
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "02_Deck_Servico",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 111937.92309318316,
+      "erro_volume_relativo": 5.893153325127209e-06,
+      "dimensoes_mm": [
+        196.0,
+        148.0,
+        4.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "03_Suporte_Motor_Direito",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 30026.89053546583,
+      "erro_volume_relativo": 1.907992774608732e-06,
+      "dimensoes_mm": [
+        98.0,
+        29.700000762939453,
+        44.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "03_Suporte_Motor_Esquerdo",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 30026.89053546582,
+      "erro_volume_relativo": 1.9079927748510466e-06,
+      "dimensoes_mm": [
+        98.0,
+        29.700000762939453,
+        44.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "05_Guia_Linha_Frente",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 6416.758494981135,
+      "erro_volume_relativo": 1.0740800409174545e-05,
+      "dimensoes_mm": [
+        23.0,
+        30.0,
+        101.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "05_Guia_Linha_Tras",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 6416.758490535474,
+      "erro_volume_relativo": 1.0740107580931758e-05,
+      "dimensoes_mm": [
+        22.999999999999986,
+        30.0,
+        101.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "06_Portasensor_45_Frente",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 5483.910748446797,
+      "erro_volume_relativo": 1.382862441863933e-06,
+      "dimensoes_mm": [
+        31.384777069091797,
+        100.0,
+        18.441631317138658
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "06_Portasensor_45_Tras",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 5483.910574611668,
+      "erro_volume_relativo": 1.351163280701287e-06,
+      "dimensoes_mm": [
+        31.384777069091783,
+        100.0,
+        18.441631317138658
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "07_Suporte_Eletroiman",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 17147.062606074807,
+      "erro_volume_relativo": 8.221802212698386e-06,
+      "dimensoes_mm": [
+        43.0,
+        115.0,
+        47.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "08_Suporte_HC_SR04",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 8487.311773734045,
+      "erro_volume_relativo": 2.0882723934394955e-05,
+      "dimensoes_mm": [
+        37.0,
+        54.0,
+        14.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "09_Bandeja_Bateria",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 24655.964662725073,
+      "erro_volume_relativo": 6.102735526566885e-06,
+      "dimensoes_mm": [
+        81.0,
+        64.0,
+        43.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "10_Suporte_Pico_Shield",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 13336.516543779899,
+      "erro_volume_relativo": 2.2058384525887844e-05,
+      "dimensoes_mm": [
+        66.0,
+        66.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "11A_Bandeja_Buck_Motores",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 9359.926213592242,
+      "erro_volume_relativo": 2.648562938024732e-05,
+      "dimensoes_mm": [
+        68.0,
+        48.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "11B_Bandeja_Buck_5V",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 9359.926213592264,
+      "erro_volume_relativo": 2.6485629377915325e-05,
+      "dimensoes_mm": [
+        68.0,
+        48.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "11C_Bandeja_Boost_12V",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 9359.926213592242,
+      "erro_volume_relativo": 2.6485629380635975e-05,
+      "dimensoes_mm": [
+        68.0,
+        48.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "11D_Bandeja_MOSFET_Diodo",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 4341.526302783235,
+      "erro_volume_relativo": 5.707825988294523e-05,
+      "dimensoes_mm": [
+        34.0,
+        42.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "11E_Bandeja_Distribuicao",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 3117.2680013632835,
+      "erro_volume_relativo": 5.8973117880683824e-05,
+      "dimensoes_mm": [
+        26.0,
+        38.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "12_Suporte_MDD3A",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 8812.837714324129,
+      "erro_volume_relativo": 3.2628142479331535e-05,
+      "dimensoes_mm": [
+        56.2599983215332,
+        55.15999984741211,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "13_Bandeja_Interface_ADC",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 9326.32622848169,
+      "erro_volume_relativo": 2.6579450293140958e-05,
+      "dimensoes_mm": [
+        62.0,
+        52.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "14_Suporte_Microswitch_Direito",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 1206.551439787897,
+      "erro_volume_relativo": 2.7949367830686604e-05,
+      "dimensoes_mm": [
+        15.0,
+        16.0,
+        16.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "14_Suporte_Microswitch_Esquerdo",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 1206.551439787897,
+      "erro_volume_relativo": 2.7949367830686604e-05,
+      "dimensoes_mm": [
+        15.0,
+        16.0,
+        16.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "15_Patim",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 8942.633619322392,
+      "erro_volume_relativo": 0.0004513248738279471,
+      "dimensoes_mm": [
+        28.0,
+        22.0,
+        56.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "16_Espacador_01",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 2289.2312430205584,
+      "erro_volume_relativo": 0.0005966968204797792,
+      "dimensoes_mm": [
+        8.997985945316032,
+        8.998992918117438,
+        42.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "16_Espacador_02",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 2289.2312430205584,
+      "erro_volume_relativo": 0.0005966968204797792,
+      "dimensoes_mm": [
+        8.997985945316032,
+        8.998992918117438,
+        42.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "16_Espacador_03",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 2289.2312430205584,
+      "erro_volume_relativo": 0.0005966968204797792,
+      "dimensoes_mm": [
+        8.997985945316032,
+        8.998992918117438,
+        42.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "16_Espacador_04",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 2289.2312430205584,
+      "erro_volume_relativo": 0.0005966968204797792,
+      "dimensoes_mm": [
+        8.997985945316032,
+        8.998992918117438,
+        42.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "17_Painel_Interruptor_Fusivel",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 2861.4378887606204,
+      "erro_volume_relativo": 0.00010570890368712848,
+      "dimensoes_mm": [
+        33.0,
+        26.999999999999986,
+        12.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "18_Bandeja_Buzzer",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 2601.2680252195264,
+      "erro_volume_relativo": 7.066131138522825e-05,
+      "dimensoes_mm": [
+        24.0,
+        34.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "19_Suporte_VS1838B",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 980.7786447144566,
+      "erro_volume_relativo": 1.6571823325889542e-05,
+      "dimensoes_mm": [
+        19.0,
+        12.0,
+        16.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "20_Passa_Cabos_Duplo_1",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 1280.4938620658852,
+      "erro_volume_relativo": 3.4846027702933106e-05,
+      "dimensoes_mm": [
+        22.0,
+        13.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "20_Passa_Cabos_Duplo_2",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 1280.4938620658852,
+      "erro_volume_relativo": 3.484602770009183e-05,
+      "dimensoes_mm": [
+        22.0,
+        13.0,
+        7.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "21_Carcaca_Tampa",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 108840.70600670483,
+      "erro_volume_relativo": 1.0702047353113874e-05,
+      "dimensoes_mm": [
+        188.0,
+        138.0,
+        40.0
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "22_Roda_Direita",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 30995.161375691085,
+      "erro_volume_relativo": 0.0005915040219722257,
+      "dimensoes_mm": [
+        67.98478269763291,
+        67.99238839372993,
+        23.999999999999993
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    },
+    {
+      "name": "22_Roda_Esquerda",
+      "watertight": true,
+      "winding": true,
+      "solidos_conexos": 1,
+      "volume_mm3": 30995.16137569111,
+      "erro_volume_relativo": 0.0005915040219717562,
+      "dimensoes_mm": [
+        67.98478269763291,
+        67.99238839372993,
+        24.000000000000004
+      ],
+      "cabe_A1_com_brim_5": true,
+      "cabe_220_com_brim_5": true
+    }
+  ],
+  "colisoes_estrutura": [],
+  "colisoes_referencias": [],
+  "keepouts": [
+    {
+      "nome": "Extracao_bateria_para_tras",
+      "condicao": "desligar ficha, abrir correias e retirar cassete IR traseira (4 M3); chassis e guia ficam montados",
+      "obstaculos": []
+    },
+    {
+      "nome": "Troca_tracker_Frente",
+      "condicao": "soltar os 2 parafusos da placa; desligar a ficha",
+      "obstaculos": []
+    },
+    {
+      "nome": "Troca_tracker_Tras",
+      "condicao": "soltar os 2 parafusos da placa; desligar a ficha",
+      "obstaculos": []
+    },
+    {
+      "nome": "Face_iman_contacto",
+      "condicao": "caixa encosta pela frente; centro de chapa a medir",
+      "obstaculos": []
+    },
+    {
+      "nome": "Curva_cabos_11A_Bandeja_Buck_Motores",
+      "condicao": "reserva superior para raios de curva aproximados; medir fichas reais",
+      "obstaculos": []
+    },
+    {
+      "nome": "Curva_cabos_11B_Bandeja_Buck_5V",
+      "condicao": "reserva superior para raios de curva aproximados; medir fichas reais",
+      "obstaculos": []
+    },
+    {
+      "nome": "Curva_cabos_11C_Bandeja_Boost_12V",
+      "condicao": "reserva superior para raios de curva aproximados; medir fichas reais",
+      "obstaculos": []
+    },
+    {
+      "nome": "Acesso_USB_Pico",
+      "condicao": "USB traseiro; ajustar orientacao exacta do shield",
+      "obstaculos": []
+    },
+    {
+      "nome": "Acesso_BOOTSEL",
+      "condicao": "pelo orificio no tecto",
+      "obstaculos": []
+    },
+    {
+      "nome": "Extracao_vertical_tampa",
+      "condicao": "subir tampa 45 mm depois de retirar 4 parafusos",
+      "obstaculos": []
+    }
+  ],
+  "furos": [
+    {
+      "interface": "base",
+      "suporte": "03_Suporte_Motor_Esquerdo",
+      "xy": [
+        -74.0,
+        66
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "03_Suporte_Motor_Esquerdo",
+      "xy": [
+        10.0,
+        66
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "03_Suporte_Motor_Direito",
+      "xy": [
+        -74.0,
+        -66
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "03_Suporte_Motor_Direito",
+      "xy": [
+        10.0,
+        -66
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        -19.5,
+        -26.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        43.5,
+        -26.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        -19.5,
+        26.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        43.5,
+        26.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "15_Patim",
+      "xy": [
+        70,
+        0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "15_Patim",
+      "xy": [
+        90,
+        0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "05_Guia_Linha_Frente",
+      "xy": [
+        94,
+        -46
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "05_Guia_Linha_Frente",
+      "xy": [
+        94,
+        46
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "05_Guia_Linha_Tras",
+      "xy": [
+        -94,
+        46
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "05_Guia_Linha_Tras",
+      "xy": [
+        -94,
+        -46
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "07_Suporte_Eletroiman",
+      "xy": [
+        94,
+        -54
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "07_Suporte_Eletroiman",
+      "xy": [
+        94,
+        54
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "08_Suporte_HC_SR04",
+      "xy": [
+        99,
+        -23
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "08_Suporte_HC_SR04",
+      "xy": [
+        99,
+        23
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -76.0,
+        -62.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -76.0,
+        -22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -28.0,
+        -62.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -28.0,
+        -22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -76.0,
+        22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -76.0,
+        62.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -28.0,
+        22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -28.0,
+        62.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        0.0,
+        -62.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        0.0,
+        -22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        48.0,
+        -62.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        48.0,
+        -22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "12_Suporte_MDD3A",
+      "xy": [
+        3.870000000000001,
+        67.33
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "12_Suporte_MDD3A",
+      "xy": [
+        44.129999999999995,
+        67.33
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        70.0,
+        -53.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        70.0,
+        -19.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        84.0,
+        -53.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        84.0,
+        -19.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "17_Painel_Interruptor_Fusivel",
+      "xy": [
+        58,
+        68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "17_Painel_Interruptor_Fusivel",
+      "xy": [
+        84,
+        68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        75.0,
+        12.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        75.0,
+        42.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        81.0,
+        12.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        81.0,
+        42.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "16_Espacador_01",
+      "xy": [
+        -92,
+        -68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "16_Espacador_02",
+      "xy": [
+        -92,
+        68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "16_Espacador_03",
+      "xy": [
+        92,
+        -68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "16_Espacador_04",
+      "xy": [
+        92,
+        68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "20_Passa_Cabos_Duplo_1",
+      "xy": [
+        -8,
+        0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "base",
+      "suporte": "20_Passa_Cabos_Duplo_1",
+      "xy": [
+        8,
+        0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "16_Espacador_01",
+      "xy": [
+        -92,
+        -68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "16_Espacador_02",
+      "xy": [
+        -92,
+        68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "16_Espacador_03",
+      "xy": [
+        92,
+        -68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "16_Espacador_04",
+      "xy": [
+        92,
+        68
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -62,
+        -29
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -62,
+        29
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -6,
+        -29
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -6,
+        29
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        22.0,
+        -22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        22.0,
+        22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        64.0,
+        -22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        64.0,
+        22.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -82.0,
+        23.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -82.0,
+        49.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -76.0,
+        23.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -76.0,
+        49.0
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "19_Suporte_VS1838B",
+      "xy": [
+        79,
+        42
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "20_Passa_Cabos_Duplo_2",
+      "xy": [
+        -8,
+        -47
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    },
+    {
+      "interface": "deck",
+      "suporte": "20_Passa_Cabos_Duplo_2",
+      "xy": [
+        8,
+        -47
+      ],
+      "obstrucao_mm3": 0,
+      "livre": true
+    }
+  ],
+  "raios_opticos": [
+    {
+      "sensor": "Frente",
+      "Y": -32,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": 95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Frente",
+      "Y": -16,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": 95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Frente",
+      "Y": 0,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": 95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Frente",
+      "Y": 16,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": 95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Frente",
+      "Y": 32,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": 95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Tras",
+      "Y": 32,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": -95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Tras",
+      "Y": 16,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": -95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Tras",
+      "Y": 0,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": -95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Tras",
+      "Y": -16,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": -95.0,
+      "obstaculos": []
+    },
+    {
+      "sensor": "Tras",
+      "Y": -32,
+      "percurso_mm": 24.041630560342615,
+      "X_chao": -95.0,
+      "obstaculos": []
+    }
+  ],
+  "rotacao_rodas": [
+    {
+      "lado": "Esquerda",
+      "obstaculos": [],
+      "metodo": "envelope cilindrico 360 graus, inclui orelhas do cubo"
+    },
+    {
+      "lado": "Direita",
+      "obstaculos": [],
+      "metodo": "envelope cilindrico 360 graus, inclui orelhas do cubo"
+    }
+  ],
+  "remocao_tampa": [
+    {
+      "elevacao_mm": 1,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 2,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 4,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 8,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 12,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 20,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 28,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 36,
+      "obstaculos": []
+    },
+    {
+      "elevacao_mm": 45,
+      "obstaculos": []
+    }
+  ],
+  "envelope_robo_mm": [
+    282.6901005174745,
+    216.04755227438892,
+    148.0369217184852
+  ],
+  "limite_300_geometria_nominal": true,
+  "parafusos_estrutura": [
+    {
+      "suporte": "03_Suporte_Motor_Esquerdo",
+      "xy": [
+        -74.0,
+        66
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "03_Suporte_Motor_Esquerdo",
+      "xy": [
+        10.0,
+        66
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "03_Suporte_Motor_Direito",
+      "xy": [
+        -74.0,
+        -66
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "03_Suporte_Motor_Direito",
+      "xy": [
+        10.0,
+        -66
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        -19.5,
+        -26.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        43.5,
+        -26.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        -19.5,
+        26.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        43.5,
+        26.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "15_Patim",
+      "xy": [
+        70,
+        0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "15_Patim",
+      "xy": [
+        90,
+        0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "05_Guia_Linha_Frente",
+      "xy": [
+        94,
+        -46
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "05_Guia_Linha_Frente",
+      "xy": [
+        94,
+        46
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "05_Guia_Linha_Tras",
+      "xy": [
+        -94,
+        46
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "05_Guia_Linha_Tras",
+      "xy": [
+        -94,
+        -46
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "07_Suporte_Eletroiman",
+      "xy": [
+        94,
+        -54
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "07_Suporte_Eletroiman",
+      "xy": [
+        94,
+        54
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "escareada",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "08_Suporte_HC_SR04",
+      "xy": [
+        99,
+        -23
+      ],
+      "comprimento_mm": 10,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "08_Suporte_HC_SR04",
+      "xy": [
+        99,
+        23
+      ],
+      "comprimento_mm": 10,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -76.0,
+        -62.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -76.0,
+        -22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -28.0,
+        -62.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -28.0,
+        -22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -76.0,
+        22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -76.0,
+        62.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -28.0,
+        22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -28.0,
+        62.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        0.0,
+        -62.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        0.0,
+        -22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        48.0,
+        -62.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        48.0,
+        -22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "12_Suporte_MDD3A",
+      "xy": [
+        3.870000000000001,
+        67.33
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "12_Suporte_MDD3A",
+      "xy": [
+        44.129999999999995,
+        67.33
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        70.0,
+        -53.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        70.0,
+        -19.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        84.0,
+        -53.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        84.0,
+        -19.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "17_Painel_Interruptor_Fusivel",
+      "xy": [
+        58,
+        68
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "17_Painel_Interruptor_Fusivel",
+      "xy": [
+        84,
+        68
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        75.0,
+        12.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        75.0,
+        42.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        81.0,
+        12.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        81.0,
+        42.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "16_Espacador_01",
+      "xy": [
+        -92,
+        -68
+      ],
+      "comprimento_mm": 55,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "16_Espacador_02",
+      "xy": [
+        -92,
+        68
+      ],
+      "comprimento_mm": 55,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "16_Espacador_03",
+      "xy": [
+        92,
+        -68
+      ],
+      "comprimento_mm": 55,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "16_Espacador_04",
+      "xy": [
+        92,
+        68
+      ],
+      "comprimento_mm": 55,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_1",
+      "xy": [
+        -8,
+        0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_1",
+      "xy": [
+        8,
+        0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -62,
+        -29
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -62,
+        29
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -6,
+        -29
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -6,
+        29
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        22.0,
+        -22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        22.0,
+        22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        64.0,
+        -22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        64.0,
+        22.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -82.0,
+        23.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -82.0,
+        49.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -76.0,
+        23.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -76.0,
+        49.0
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "19_Suporte_VS1838B",
+      "xy": [
+        79,
+        42
+      ],
+      "comprimento_mm": 8,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_2",
+      "xy": [
+        -8,
+        -47
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_2",
+      "xy": [
+        8,
+        -47
+      ],
+      "comprimento_mm": 12,
+      "tipo_cabeca": "cilindrica + anilha 1.0 mm",
+      "obstrucao_haste": []
+    }
+  ],
+  "acesso_ferramenta": [
+    {
+      "suporte": "03_Suporte_Motor_Esquerdo",
+      "xy": [
+        -74.0,
+        66
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11B_Bandeja_Buck_5V",
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "03_Suporte_Motor_Esquerdo",
+      "xy": [
+        10.0,
+        66
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "12_Suporte_MDD3A",
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "03_Suporte_Motor_Direito",
+      "xy": [
+        -74.0,
+        -66
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11A_Bandeja_Buck_Motores",
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "03_Suporte_Motor_Direito",
+      "xy": [
+        10.0,
+        -66
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11C_Bandeja_Boost_12V",
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        -19.5,
+        -26.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11A_Bandeja_Buck_Motores",
+        "10_Suporte_Pico_Shield",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        43.5,
+        -26.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11C_Bandeja_Boost_12V",
+        "13_Bandeja_Interface_ADC",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        -19.5,
+        26.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11B_Bandeja_Buck_5V",
+        "10_Suporte_Pico_Shield",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "09_Bandeja_Bateria",
+      "xy": [
+        43.5,
+        26.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "12_Suporte_MDD3A",
+        "13_Bandeja_Interface_ADC",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "15_Patim",
+      "xy": [
+        70,
+        0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "13_Bandeja_Interface_ADC",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "15_Patim",
+      "xy": [
+        90,
+        0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "05_Guia_Linha_Frente",
+      "xy": [
+        94,
+        -46
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11D_Bandeja_MOSFET_Diodo",
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "05_Guia_Linha_Frente",
+      "xy": [
+        94,
+        46
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "05_Guia_Linha_Tras",
+      "xy": [
+        -94,
+        46
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "05_Guia_Linha_Tras",
+      "xy": [
+        -94,
+        -46
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "07_Suporte_Eletroiman",
+      "xy": [
+        94,
+        -54
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "11D_Bandeja_MOSFET_Diodo",
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "07_Suporte_Eletroiman",
+      "xy": [
+        94,
+        54
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "08_Suporte_HC_SR04",
+      "xy": [
+        99,
+        -23
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "08_Suporte_HC_SR04",
+      "xy": [
+        99,
+        23
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -76.0,
+        -62.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -76.0,
+        -22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -28.0,
+        -62.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11A_Bandeja_Buck_Motores",
+      "xy": [
+        -28.0,
+        -22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "10_Suporte_Pico_Shield",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -76.0,
+        22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "18_Bandeja_Buzzer",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -76.0,
+        62.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -28.0,
+        22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "10_Suporte_Pico_Shield",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11B_Bandeja_Buck_5V",
+      "xy": [
+        -28.0,
+        62.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        0.0,
+        -62.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        0.0,
+        -22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "10_Suporte_Pico_Shield",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        48.0,
+        -62.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11C_Bandeja_Boost_12V",
+      "xy": [
+        48.0,
+        -22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "13_Bandeja_Interface_ADC",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "12_Suporte_MDD3A",
+      "xy": [
+        3.870000000000001,
+        67.33
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "12_Suporte_MDD3A",
+      "xy": [
+        44.129999999999995,
+        67.33
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        70.0,
+        -53.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        70.0,
+        -19.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "13_Bandeja_Interface_ADC",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        84.0,
+        -53.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11D_Bandeja_MOSFET_Diodo",
+      "xy": [
+        84.0,
+        -19.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "17_Painel_Interruptor_Fusivel",
+      "xy": [
+        58,
+        68
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "17_Painel_Interruptor_Fusivel",
+      "xy": [
+        84,
+        68
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        75.0,
+        12.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "13_Bandeja_Interface_ADC",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        75.0,
+        42.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "19_Suporte_VS1838B",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        81.0,
+        12.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "11E_Bandeja_Distribuicao",
+      "xy": [
+        81.0,
+        42.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "19_Suporte_VS1838B",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "16_Espacador_01",
+      "xy": [
+        -92,
+        -68
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "16_Espacador_02",
+      "xy": [
+        -92,
+        68
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "16_Espacador_03",
+      "xy": [
+        92,
+        -68
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "16_Espacador_04",
+      "xy": [
+        92,
+        68
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_1",
+      "xy": [
+        -8,
+        0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "10_Suporte_Pico_Shield",
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_1",
+      "xy": [
+        8,
+        0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "02_Deck_Servico"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -62,
+        -29
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -62,
+        29
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -6,
+        -29
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "10_Suporte_Pico_Shield",
+      "xy": [
+        -6,
+        29
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        22.0,
+        -22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        22.0,
+        22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        64.0,
+        -22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "13_Bandeja_Interface_ADC",
+      "xy": [
+        64.0,
+        22.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -82.0,
+        23.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -82.0,
+        49.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -76.0,
+        23.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "18_Bandeja_Buzzer",
+      "xy": [
+        -76.0,
+        49.0
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "19_Suporte_VS1838B",
+      "xy": [
+        79,
+        42
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_2",
+      "xy": [
+        -8,
+        -47
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    },
+    {
+      "suporte": "20_Passa_Cabos_Duplo_2",
+      "xy": [
+        8,
+        -47
+      ],
+      "ferramenta_diam_mm": 5,
+      "profundidade_mm": 60,
+      "retirar_antes": [
+        "21_Carcaca_Tampa"
+      ],
+      "metodo": "cilindro vertical; referencias eletricas desconhecidas requerem confirmacao fisica"
+    }
+  ],
+  "parafusos_m3_sem_obstrucao": true,
+  "contacto_caixa": {
+    "obstaculos": [],
+    "posicao_face_x": 153,
+    "nota": "microswitches mostrados comprimidos; tolerancia de altura da chapa nao especificada, precisa medicao"
+  },
+  "distancia_optica_curso_mm": [
+    18.384776310850235,
+    29.698484809834994
+  ],
+  "apertura": {
+    "min_mm": 123.5,
+    "nose_largura_mm": 115,
+    "folga_total_mm": 8.5,
+    "caixa_largura_max_mm": 94.5,
+    "HC_fundo_mm": 77,
+    "caixa_altura_max_mm": 68.25,
+    "nota": "Apenas nariz cabe na abertura; chassis/rodas ficam fora. Profundidade de recolha real por ensaiar."
+  },
+  "estabilidade_estimativa": {
+    "massa_g": 988.5893891430003,
+    "CG_mm": [
+      7.488414897116155,
+      0.4477400906625099,
+      65.02456688196
+    ],
+    "premissas": "PETG 1.27 g/cm3; volume CAD x 70% efetivo; massas comerciais estimadas; sem cablagem nem caixa. NAO valida estabilidade dinamica.",
+    "apoios_xy": [
+      [
+        -14,
+        -101
+      ],
+      [
+        -14,
+        101
+      ],
+      [
+        80,
+        0
+      ]
+    ],
+    "CG_longitudinal_dentro": true
+  },
+  "limites_validacao": [
+    "Conectores e componentes desconhecidos sao envelopes; verificar com componentes comprados.",
+    "Nao executado fatiador nem teste de impressao; manifold e dimensao nao bastam para validar fabricacao.",
+    "Nao ensaiadas rigidez, fadiga, calor, aderencia, leitura IR inclinada e massa da caixa.",
+    "Furos de sensores/shield, eixos TT, magneto e bateria permanecem provisórios.",
+    "Acesso de ferramenta verificado separadamente por cilindros no relatorio de interfaces; confirmar comprimentos reais."
+  ]
+}

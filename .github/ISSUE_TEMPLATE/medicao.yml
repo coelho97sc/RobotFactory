@@ -1,0 +1,43 @@
+name: Medição de componente
+description: Registar medidas físicas ou de desenho técnico para substituir uma hipótese provisória.
+title: "[Medição] "
+labels: ["measurement"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Componente e referência
+      placeholder: "Ex.: motor TT amarelo, revisão/fornecedor"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Origem da medida
+      options:
+        - Medida na peça real com paquímetro
+        - Desenho técnico oficial da referência exata
+        - Outra fonte documentada
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Medidas, tolerâncias e sistema de coordenadas
+      description: Inclui unidades, pontos de referência, furos, conectores e espaço de remoção.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidência
+      description: Ligações públicas ou fotografias sem dados pessoais. Não uses fotografias como única escala.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmações
+      options:
+        - label: Identifiquei a revisão exata do componente ou assinalei que é desconhecida.
+          required: true
+        - label: Posso disponibilizar esta informação publicamente.
+          required: true

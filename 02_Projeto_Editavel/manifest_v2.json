@@ -1,0 +1,3148 @@
+{
+  "revisao": "V2-PROVISORIA-ENCAIXES-PENDENTES",
+  "unidade_STL": "mm numericos",
+  "whitelist_imprimivel": [
+    "01_Chassis",
+    "02_Deck_Servico",
+    "03_Suporte_Motor_Direito",
+    "03_Suporte_Motor_Esquerdo",
+    "05_Guia_Linha_Frente",
+    "05_Guia_Linha_Tras",
+    "06_Portasensor_45_Frente",
+    "06_Portasensor_45_Tras",
+    "07_Suporte_Eletroiman",
+    "08_Suporte_HC_SR04",
+    "09_Bandeja_Bateria",
+    "10_Suporte_Pico_Shield",
+    "11A_Bandeja_Buck_Motores",
+    "11B_Bandeja_Buck_5V",
+    "11C_Bandeja_Boost_12V",
+    "11D_Bandeja_MOSFET_Diodo",
+    "11E_Bandeja_Distribuicao",
+    "12_Suporte_MDD3A",
+    "13_Bandeja_Interface_ADC",
+    "14_Suporte_Microswitch_Direito",
+    "14_Suporte_Microswitch_Esquerdo",
+    "15_Patim",
+    "16_Espacador_01",
+    "16_Espacador_02",
+    "16_Espacador_03",
+    "16_Espacador_04",
+    "17_Painel_Interruptor_Fusivel",
+    "18_Bandeja_Buzzer",
+    "19_Suporte_VS1838B",
+    "20_Passa_Cabos_Duplo_1",
+    "20_Passa_Cabos_Duplo_2",
+    "21_Carcaca_Tampa",
+    "22_Roda_Direita",
+    "22_Roda_Esquerda"
+  ],
+  "parts": [
+    {
+      "name": "01_Chassis",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/01_Chassis.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/01_Chassis.stl",
+      "step": "02_Projeto_Editavel/01_Chassis.step",
+      "bounds_assembly": [
+        -103.00559446169282,
+        -80.00559446169282,
+        54.99881194607256,
+        103.00559446169282,
+        80.00559446169282,
+        62.01989906300224
+      ],
+      "bounds_print": [
+        -0.003384499342412256,
+        -0.003384499342410114,
+        -0.012573620403261664,
+        206.00338449934242,
+        160.00338449934242,
+        7.000748502559773
+      ],
+      "volume_mm3": 129463.98964534797,
+      "mass_g": null,
+      "note": "Face superior lisa na mesa, nervuras para cima. PETG 5 perimetros, 35% gyroid, 5 camadas topo/fundo.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "02_Deck_Servico",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/02_Deck_Servico.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/02_Deck_Servico.stl",
+      "step": "02_Projeto_Editavel/02_Deck_Servico.step",
+      "bounds_assembly": [
+        -98.00419587126962,
+        -74.00419587126962,
+        103.99456954028393,
+        98.00419587126962,
+        74.00419587126962,
+        108.00543045971607
+      ],
+      "bounds_print": [
+        -0.002538399506816211,
+        -0.002538399506816185,
+        -0.002918586565561738,
+        196.00253839950682,
+        148.00253839950682,
+        4.002918586565562
+      ],
+      "volume_mm3": 111937.26342972697,
+      "mass_g": null,
+      "note": "Face superior na mesa, porcas cativas para cima; colocar porcas antes de instalar o deck.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "03_Suporte_Motor_Direito",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/03_Suporte_Motor_Direito.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/03_Suporte_Motor_Direito.stl",
+      "step": "02_Projeto_Editavel/03_Suporte_Motor_Direito.step",
+      "bounds_assembly": [
+        -81.00139869042322,
+        -80.853496576058,
+        13.998601309576783,
+        17.001398690423215,
+        -51.14650342394199,
+        58.001398690423215
+      ],
+      "bounds_print": [
+        -0.000846199835601684,
+        -0.002237938582492891,
+        -0.000846199835609567,
+        98.0008461998356,
+        29.70223793858249,
+        44.00084619983561
+      ],
+      "volume_mm3": 30026.947826665328,
+      "mass_g": null,
+      "note": "Abertura para cima; PETG 5 perimetros; calcos silicone 1 mm inferior e 3 mm superior, ajustar ao TT real.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "03_Suporte_Motor_Esquerdo",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/03_Suporte_Motor_Esquerdo.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/03_Suporte_Motor_Esquerdo.stl",
+      "step": "02_Projeto_Editavel/03_Suporte_Motor_Esquerdo.step",
+      "bounds_assembly": [
+        -81.00139869042322,
+        51.14650342394199,
+        13.998601309576786,
+        17.001398690423212,
+        80.853496576058,
+        58.001398690423215
+      ],
+      "bounds_print": [
+        -0.000846199835601684,
+        -0.002237938582492891,
+        -0.000846199835609567,
+        98.0008461998356,
+        29.70223793858249,
+        44.00084619983561
+      ],
+      "volume_mm3": 30026.947826665324,
+      "mass_g": null,
+      "note": "Abertura para cima; PETG 5 perimetros; calcos silicone 1 mm inferior e 3 mm superior, ajustar ao TT real.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "05_Guia_Linha_Frente",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/05_Guia_Linha_Frente.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/05_Guia_Linha_Frente.stl",
+      "step": "02_Projeto_Editavel/05_Guia_Linha_Frente.step",
+      "bounds_assembly": [
+        89.99999989999998,
+        -50.500000100000086,
+        27.999999899999978,
+        113.00118890185973,
+        50.500000100000065,
+        58.001188901859734
+      ],
+      "bounds_print": [
+        -1.0000001465199985e-07,
+        -0.0007609651180466513,
+        -1.0000007815970093e-07,
+        23.000746677935062,
+        30.000000100000044,
+        101.00000010000004
+      ],
+      "volume_mm3": 6416.689574599127,
+      "mass_g": null,
+      "note": "Guia vertical, quatro M3 com anilhas; curso ±4 mm. Imprimir de lado com suporte so na travessa se necessario.",
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "05_Guia_Linha_Tras",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/05_Guia_Linha_Tras.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/05_Guia_Linha_Tras.stl",
+      "step": "02_Projeto_Editavel/05_Guia_Linha_Tras.step",
+      "bounds_assembly": [
+        -113.00118890185973,
+        -50.500000100000044,
+        27.999999899999974,
+        -89.99999989999998,
+        50.5000001000001,
+        58.001188901859734
+      ],
+      "bounds_print": [
+        -0.0007466779350495368,
+        -0.0007609651180477774,
+        -1.0000004863484514e-07,
+        23.000000100000044,
+        30.000000100000044,
+        101.00000010000008
+      ],
+      "volume_mm3": 6416.68957459913,
+      "mass_g": null,
+      "note": "Guia vertical, quatro M3 com anilhas; curso ±4 mm. Imprimir de lado com suporte so na travessa se necessario.",
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "06_Portasensor_45_Frente",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/06_Portasensor_45_Frente.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/06_Portasensor_45_Frente.stl",
+      "step": "02_Projeto_Editavel/06_Portasensor_45_Frente.step",
+      "bounds_assembly": [
+        112.99881109814027,
+        -50.00000010000003,
+        13.742567159702796,
+        129.6776696296637,
+        50.000000100000015,
+        44.000000100000015
+      ],
+      "bounds_print": [
+        -1.0000002849101387e-07,
+        -1.0000000892608264e-07,
+        -0.002554617604468297,
+        31.384776410850254,
+        100.00000010000002,
+        18.44163066034266
+      ],
+      "volume_mm3": 5483.903164963075,
+      "mass_g": null,
+      "note": "Face plana traseira na mesa; suporte local nos pequenos ressaltos. Porcas M2.5; passo dos furos ainda a medir.",
+      "print_rotation_deg": [
+        0,
+        -45,
+        0
+      ]
+    },
+    {
+      "name": "06_Portasensor_45_Tras",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/06_Portasensor_45_Tras.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/06_Portasensor_45_Tras.stl",
+      "step": "02_Projeto_Editavel/06_Portasensor_45_Tras.step",
+      "bounds_assembly": [
+        -129.6776696296637,
+        -50.0000001,
+        13.742567159702796,
+        -112.99881109814027,
+        50.00000010000003,
+        44.000000100000015
+      ],
+      "bounds_print": [
+        -1.000000046720775e-07,
+        -1.0000000799360577e-07,
+        -0.0025546176044701097,
+        31.38477641085028,
+        100.00000010000002,
+        18.44163066034266
+      ],
+      "volume_mm3": 5483.903164963077,
+      "mass_g": null,
+      "note": "Face plana traseira na mesa; suporte local nos pequenos ressaltos. Porcas M2.5; passo dos furos ainda a medir.",
+      "print_rotation_deg": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "name": "07_Suporte_Eletroiman",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/07_Suporte_Eletroiman.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/07_Suporte_Eletroiman.stl",
+      "step": "02_Projeto_Editavel/07_Suporte_Eletroiman.step",
+      "bounds_assembly": [
+        88.99999989999998,
+        -57.50000010000002,
+        14.999999899999978,
+        136.0016084789867,
+        57.50000010000002,
+        58.001188901859734
+      ],
+      "bounds_print": [
+        -1.0000002875649091e-07,
+        -1.0000002875649091e-07,
+        -0.0010101760297817374,
+        43.000760965118054,
+        115.00000010000002,
+        47.00000010000003
+      ],
+      "volume_mm3": 17146.92162747663,
+      "mass_g": null,
+      "note": "Face traseira da travessa na mesa; suporte nas orelhas. M4 a confirmar; anilha termica silicone/fibra 2 mm, sem encostar corpo quente ao PETG.",
+      "print_rotation_deg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "name": "08_Suporte_HC_SR04",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/08_Suporte_HC_SR04.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/08_Suporte_HC_SR04.stl",
+      "step": "02_Projeto_Editavel/08_Suporte_HC_SR04.step",
+      "bounds_assembly": [
+        95.99999989999996,
+        -27.000000100000044,
+        61.99881109814026,
+        110.00000010000002,
+        27.000000100000044,
+        99.00000010000002
+      ],
+      "bounds_print": [
+        -1.00000019214237e-07,
+        -1.0000002842170943e-07,
+        -1.0000001421085471e-07,
+        37.00076096511804,
+        54.00000010000003,
+        14.000000100000026
+      ],
+      "volume_mm3": 8487.134539246468,
+      "mass_g": null,
+      "note": "Deitar face traseira na mesa. Placa real 3 mm a frente com distanciadores M2; medir furos.",
+      "print_rotation_deg": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "name": "09_Bandeja_Bateria",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/09_Bandeja_Bateria.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/09_Bandeja_Bateria.stl",
+      "step": "02_Projeto_Editavel/09_Bandeja_Bateria.step",
+      "bounds_assembly": [
+        -28.50209798563481,
+        -32.00000010000001,
+        14.99790201436519,
+        52.50209798563481,
+        32.000000100000015,
+        58.001188901859734
+      ],
+      "bounds_print": [
+        -0.0012692497534024976,
+        -1.0000001464821375e-07,
+        -0.001269249753414536,
+        81.00126924975342,
+        64.00000010000002,
+        43.00076096511806
+      ],
+      "volume_mm3": 24655.81419481185,
+      "mass_g": null,
+      "note": "Imprimir fundo na mesa. 2 correias 10 mm, espuma 1 mm; tirar bateria no sentido -X.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "10_Suporte_Pico_Shield",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/10_Suporte_Pico_Shield.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/10_Suporte_Pico_Shield.stl",
+      "step": "02_Projeto_Editavel/10_Suporte_Pico_Shield.step",
+      "bounds_assembly": [
+        -67.0020979856348,
+        -33.00209798563481,
+        107.9979020143652,
+        -0.9979020143651882,
+        33.00209798563481,
+        115.0024476332406
+      ],
+      "bounds_print": [
+        -0.0012692497534081057,
+        -0.0012692497534080927,
+        -0.0012692497534101288,
+        66.0012692497534,
+        66.0012692497534,
+        7.001566587007746
+      ],
+      "volume_mm3": 13336.81073227938,
+      "mass_g": null,
+      "note": "Passo dos furos 49 x 49 PROVISORIO. 4x M2x10 + porcas M2; Pico sobre headers do shield.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "11A_Bandeja_Buck_Motores",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/11A_Bandeja_Buck_Motores.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/11A_Bandeja_Buck_Motores.stl",
+      "step": "02_Projeto_Editavel/11A_Bandeja_Buck_Motores.step",
+      "bounds_assembly": [
+        -86.00209798563482,
+        -66.00209798563482,
+        61.997552366759386,
+        -17.997902014365184,
+        -17.99790201436519,
+        69.00209798563482
+      ],
+      "bounds_print": [
+        -0.0012692497534031767,
+        -0.001269249753413021,
+        -0.0012692497534084724,
+        68.0012692497534,
+        48.0012692497534,
+        7.00156658700776
+      ],
+      "volume_mm3": 9360.174123695017,
+      "mass_g": null,
+      "note": "Superficie plana superior na mesa, pes para cima. Placa em 4 nylon M2 de 4 mm; porcas M2 no vao de 4 mm sob bandeja, montar antes de prender bandeja.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "11B_Bandeja_Buck_5V",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/11B_Bandeja_Buck_5V.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/11B_Bandeja_Buck_5V.stl",
+      "step": "02_Projeto_Editavel/11B_Bandeja_Buck_5V.step",
+      "bounds_assembly": [
+        -86.00209798563482,
+        17.997902014365188,
+        61.99755236675938,
+        -17.997902014365184,
+        66.00209798563482,
+        69.00209798563482
+      ],
+      "bounds_print": [
+        -0.0012692497534022677,
+        -0.001269249753413021,
+        -0.0012692497534084724,
+        68.0012692497534,
+        48.00126924975341,
+        7.001566587007753
+      ],
+      "volume_mm3": 9360.174123695017,
+      "mass_g": null,
+      "note": "Superficie plana superior na mesa, pes para cima. Placa em 4 nylon M2 de 4 mm; porcas M2 no vao de 4 mm sob bandeja, montar antes de prender bandeja.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "11C_Bandeja_Boost_12V",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/11C_Bandeja_Boost_12V.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/11C_Bandeja_Boost_12V.stl",
+      "step": "02_Projeto_Editavel/11C_Bandeja_Boost_12V.step",
+      "bounds_assembly": [
+        -10.002097985634814,
+        -66.00209798563482,
+        61.99755236675938,
+        58.00209798563481,
+        -17.997902014365188,
+        69.00209798563482
+      ],
+      "bounds_print": [
+        -0.0012692497534031767,
+        -0.001269249753413021,
+        -0.0012692497534084724,
+        68.0012692497534,
+        48.0012692497534,
+        7.00156658700776
+      ],
+      "volume_mm3": 9360.17412369502,
+      "mass_g": null,
+      "note": "Superficie plana superior na mesa, pes para cima. Placa em 4 nylon M2 de 4 mm; porcas M2 no vao de 4 mm sob bandeja, montar antes de prender bandeja.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "11D_Bandeja_MOSFET_Diodo",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/11D_Bandeja_MOSFET_Diodo.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/11D_Bandeja_MOSFET_Diodo.stl",
+      "step": "02_Projeto_Editavel/11D_Bandeja_MOSFET_Diodo.step",
+      "bounds_assembly": [
+        59.99790201436519,
+        -57.00209798563481,
+        61.997552366759386,
+        94.0020979856348,
+        -14.99790201436519,
+        69.0020979856348
+      ],
+      "bounds_print": [
+        -0.0012692497534031767,
+        -0.0012692497534026125,
+        -0.0012692497534076723,
+        34.001269249753406,
+        42.001269249753406,
+        7.001566587007742
+      ],
+      "volume_mm3": 4341.7741236950205,
+      "mass_g": null,
+      "note": "Superficie plana superior na mesa, pes para cima. Placa em 4 nylon M2 de 4 mm; porcas M2 no vao de 4 mm sob bandeja, montar antes de prender bandeja.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "11E_Bandeja_Distribuicao",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/11E_Bandeja_Distribuicao.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/11E_Bandeja_Distribuicao.stl",
+      "step": "02_Projeto_Editavel/11E_Bandeja_Distribuicao.step",
+      "bounds_assembly": [
+        64.9979020143652,
+        7.99790201436519,
+        61.997584976148985,
+        91.0020979856348,
+        46.00209798563481,
+        69.0020979856348
+      ],
+      "bounds_print": [
+        -0.0012692497534031767,
+        -0.0012692497534010033,
+        -0.0012692497534044524,
+        26.001269249753403,
+        38.001269249753406,
+        7.001563530675256
+      ],
+      "volume_mm3": 3117.451847218557,
+      "mass_g": null,
+      "note": "Superficie plana superior na mesa, pes para cima. Placa em 4 nylon M2 de 4 mm; porcas M2 no vao de 4 mm sob bandeja, montar antes de prender bandeja.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "12_Suporte_MDD3A",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/12_Suporte_MDD3A.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/12_Suporte_MDD3A.stl",
+      "step": "02_Projeto_Editavel/12_Suporte_MDD3A.step",
+      "bounds_assembly": [
+        -4.132097985634812,
+        17.167902014365193,
+        61.99790201436519,
+        52.13209798563481,
+        72.33000010000002,
+        69.00244763324062
+      ],
+      "bounds_print": [
+        -0.0012692497534024976,
+        -0.0012692497534036457,
+        -0.0012692497534041068,
+        56.2612692497534,
+        55.16000010000002,
+        7.001566587007748
+      ],
+      "volume_mm3": 8813.125270231134,
+      "mass_g": null,
+      "note": "Placa a 4 mm da base. Furos fabricante 43.18 x 36.58; confirmar variante/altura de soldas.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "13_Bandeja_Interface_ADC",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/13_Bandeja_Interface_ADC.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/13_Bandeja_Interface_ADC.stl",
+      "step": "02_Projeto_Editavel/13_Bandeja_Interface_ADC.step",
+      "bounds_assembly": [
+        11.997902014365192,
+        -26.002097985634812,
+        107.99755236675938,
+        74.0020979856348,
+        26.00209798563481,
+        115.0020979856348
+      ],
+      "bounds_print": [
+        -0.0012692497534031767,
+        -0.0012692497534026125,
+        -0.0012692497534076723,
+        62.001269249753406,
+        52.001269249753406,
+        7.001566587007746
+      ],
+      "volume_mm3": 9326.574123695016,
+      "mass_g": null,
+      "note": "Superficie plana superior na mesa, pes para cima. Placa em 4 nylon M2 de 4 mm; porcas M2 no vao de 4 mm sob bandeja, montar antes de prender bandeja.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "14_Suporte_Microswitch_Direito",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/14_Suporte_Microswitch_Direito.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/14_Suporte_Microswitch_Direito.stl",
+      "step": "02_Projeto_Editavel/14_Suporte_Microswitch_Direito.step",
+      "bounds_assembly": [
+        135.99881109814027,
+        -41.00000010000003,
+        24.99999989999999,
+        151.00000010000002,
+        -24.99999989999997,
+        41.00083925425394
+      ],
+      "bounds_print": [
+        -0.000760965118046274,
+        -1.0000000532907051e-07,
+        -1.0000000397205465e-07,
+        15.000000100000005,
+        16.000000100000005,
+        16.000527096189447
+      ],
+      "volume_mm3": 1206.5177183803917,
+      "mass_g": null,
+      "note": "Ajustar alavanca para atuar 0.5-1 mm antes da face do iman e permitir recuo. Medir microswitch real.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "14_Suporte_Microswitch_Esquerdo",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/14_Suporte_Microswitch_Esquerdo.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/14_Suporte_Microswitch_Esquerdo.stl",
+      "step": "02_Projeto_Editavel/14_Suporte_Microswitch_Esquerdo.step",
+      "bounds_assembly": [
+        135.99881109814027,
+        24.99999989999997,
+        24.99999989999999,
+        151.00000010000002,
+        41.00000010000003,
+        41.00083925425394
+      ],
+      "bounds_print": [
+        -0.000760965118046274,
+        -1.0000000532907051e-07,
+        -1.0000000397205465e-07,
+        15.000000100000005,
+        16.000000100000005,
+        16.000527096189447
+      ],
+      "volume_mm3": 1206.5177183803917,
+      "mass_g": null,
+      "note": "Ajustar alavanca para atuar 0.5-1 mm antes da face do iman e permitir recuo. Medir microswitch real.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "15_Patim",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/15_Patim.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/15_Patim.stl",
+      "step": "02_Projeto_Editavel/15_Patim.step",
+      "bounds_assembly": [
+        65.9979020143652,
+        -11.00209798563481,
+        1.9930069478839703,
+        94.0020979856348,
+        11.002097985634808,
+        58.00209798563481
+      ],
+      "bounds_print": [
+        -0.0012692497534023376,
+        -0.0012692497534014682,
+        -0.004475777164970466,
+        28.001269249753403,
+        22.001269249753403,
+        56.0012692497534
+      ],
+      "volume_mm3": 8946.67147469689,
+      "mass_g": null,
+      "note": "Brim 5 mm, patim na mesa. PTFE 2 mm comercial na base; ensaiar atrito e estabilidade.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "16_Espacador_01",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/16_Espacador_01.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/16_Espacador_01.stl",
+      "step": "02_Projeto_Editavel/16_Espacador_01.step",
+      "bounds_assembly": [
+        -96.50314692845222,
+        -72.50314692845222,
+        61.99685307154778,
+        -87.49685307154778,
+        -63.49685307154778,
+        104.00314692845222
+      ],
+      "bounds_print": [
+        -1.0000000181652896e-07,
+        -0.001510612870467591,
+        -0.002014154724236698,
+        9.002014154724236,
+        9.001510612870467,
+        42.002014154724236
+      ],
+      "volume_mm3": 2290.5980355853894,
+      "mass_g": null,
+      "note": "Altura 42 mm; M3x55 passante, anilhas e porca cativa no chassis.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "16_Espacador_02",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/16_Espacador_02.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/16_Espacador_02.stl",
+      "step": "02_Projeto_Editavel/16_Espacador_02.step",
+      "bounds_assembly": [
+        -96.50314692845222,
+        63.49685307154778,
+        61.99685307154778,
+        -87.49685307154778,
+        72.50314692845222,
+        104.00314692845222
+      ],
+      "bounds_print": [
+        -1.0000000181652896e-07,
+        -0.001510612870467591,
+        -0.002014154724236698,
+        9.002014154724236,
+        9.001510612870467,
+        42.002014154724236
+      ],
+      "volume_mm3": 2290.5980355853894,
+      "mass_g": null,
+      "note": "Altura 42 mm; M3x55 passante, anilhas e porca cativa no chassis.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "16_Espacador_03",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/16_Espacador_03.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/16_Espacador_03.stl",
+      "step": "02_Projeto_Editavel/16_Espacador_03.step",
+      "bounds_assembly": [
+        87.49685307154778,
+        -72.50314692845222,
+        61.99685307154778,
+        96.50314692845222,
+        -63.49685307154778,
+        104.00314692845222
+      ],
+      "bounds_print": [
+        -1.0000000181652896e-07,
+        -0.001510612870467591,
+        -0.002014154724236698,
+        9.002014154724236,
+        9.001510612870467,
+        42.002014154724236
+      ],
+      "volume_mm3": 2290.5980355853894,
+      "mass_g": null,
+      "note": "Altura 42 mm; M3x55 passante, anilhas e porca cativa no chassis.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "16_Espacador_04",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/16_Espacador_04.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/16_Espacador_04.stl",
+      "step": "02_Projeto_Editavel/16_Espacador_04.step",
+      "bounds_assembly": [
+        87.49685307154778,
+        63.49685307154778,
+        61.99685307154778,
+        96.50314692845222,
+        72.50314692845222,
+        104.00314692845222
+      ],
+      "bounds_print": [
+        -1.0000000181652896e-07,
+        -0.001510612870467591,
+        -0.002014154724236698,
+        9.002014154724236,
+        9.001510612870467,
+        42.002014154724236
+      ],
+      "volume_mm3": 2290.5980355853894,
+      "mass_g": null,
+      "note": "Altura 42 mm; M3x55 passante, anilhas e porca cativa no chassis.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "17_Painel_Interruptor_Fusivel",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/17_Painel_Interruptor_Fusivel.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/17_Painel_Interruptor_Fusivel.stl",
+      "step": "02_Projeto_Editavel/17_Painel_Interruptor_Fusivel.step",
+      "bounds_assembly": [
+        53.99999989999998,
+        63.99999989999998,
+        61.998811098140266,
+        87.00000010000002,
+        76.00419587126962,
+        89.00000010000002
+      ],
+      "bounds_print": [
+        -1.0000001465494392e-07,
+        -1.0000000043735904e-07,
+        -1.0000000991053283e-07,
+        33.000000100000015,
+        27.000760965118058,
+        12.002685506298997
+      ],
+      "volume_mm3": 2861.1354412698233,
+      "mass_g": null,
+      "note": "Medir recorte real do interruptor e diametro do porta-fusivel; lado +Y acessivel.",
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "18_Bandeja_Buzzer",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/18_Bandeja_Buzzer.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/18_Bandeja_Buzzer.stl",
+      "step": "02_Projeto_Editavel/18_Bandeja_Buzzer.step",
+      "bounds_assembly": [
+        -91.0020979856348,
+        18.997902014365188,
+        107.99758497614899,
+        -66.9979020143652,
+        53.00209798563481,
+        115.0020979856348
+      ],
+      "bounds_print": [
+        -0.0012692497534031767,
+        -0.0012692497534010033,
+        -0.0012692497534044524,
+        24.001269249753403,
+        34.001269249753406,
+        7.00156353067525
+      ],
+      "volume_mm3": 2601.4518472185564,
+      "mass_g": null,
+      "note": "Superficie plana superior na mesa, pes para cima. Placa em 4 nylon M2 de 4 mm; porcas M2 no vao de 4 mm sob bandeja, montar antes de prender bandeja.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "19_Suporte_VS1838B",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/19_Suporte_VS1838B.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/19_Suporte_VS1838B.stl",
+      "step": "02_Projeto_Editavel/19_Suporte_VS1838B.step",
+      "bounds_assembly": [
+        73.99999989999998,
+        35.999999899999985,
+        107.99881109814027,
+        90.00000010000002,
+        48.000000100000015,
+        127.0000001
+      ],
+      "bounds_print": [
+        -1.0000000320237283e-07,
+        -1.0000000320237283e-07,
+        -1.0000000320237283e-07,
+        19.000760965118044,
+        12.000000100000003,
+        16.000000100000005
+      ],
+      "volume_mm3": 980.7623916933768,
+      "mass_g": null,
+      "note": "Abertura 6 x 8 provisoria; retencao por pequena brida, pernas protegidas por tubo isolante.",
+      "print_rotation_deg": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "name": "20_Passa_Cabos_Duplo_1",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/20_Passa_Cabos_Duplo_1.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/20_Passa_Cabos_Duplo_1.stl",
+      "step": "02_Projeto_Editavel/20_Passa_Cabos_Duplo_1.step",
+      "bounds_assembly": [
+        -11.000000100000005,
+        -6.500000100000004,
+        61.99764529185373,
+        11.000000100000005,
+        6.500000100000004,
+        69.00235470814627
+      ],
+      "bounds_print": [
+        -1.0000000397205465e-07,
+        -1.0000000397205465e-07,
+        -0.0017331707716613277,
+        22.00000010000001,
+        13.000000100000005,
+        7.0017331707716615
+      ],
+      "volume_mm3": 1280.4492434960741,
+      "mass_g": null,
+      "note": "Canais separados; fixar chicotes com bridas, sem apertar isolamento.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "20_Passa_Cabos_Duplo_2",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/20_Passa_Cabos_Duplo_2.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/20_Passa_Cabos_Duplo_2.stl",
+      "step": "02_Projeto_Editavel/20_Passa_Cabos_Duplo_2.step",
+      "bounds_assembly": [
+        -11.000000100000086,
+        -53.50000010000001,
+        107.99764529185364,
+        11.000000100000106,
+        -40.49999989999999,
+        115.00235470814636
+      ],
+      "bounds_print": [
+        -1.000000863316734e-07,
+        -1.0000000397205465e-07,
+        -0.0017331707717490308,
+        22.000000100000108,
+        13.000000100000005,
+        7.001733170771749
+      ],
+      "volume_mm3": 1280.4492434960778,
+      "mass_g": null,
+      "note": "Canais separados; fixar chicotes com bridas, sem apertar isolamento.",
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "21_Carcaca_Tampa",
+      "category": "IMPRIMIR_ESTRUTURA",
+      "stl": "03_STL_Para_Imprimir/21_Carcaca_Tampa.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/21_Carcaca_Tampa.stl",
+      "step": "02_Projeto_Editavel/21_Carcaca_Tampa.step",
+      "bounds_assembly": [
+        -94.003360230337,
+        -69.003360230337,
+        107.996639769663,
+        94.003360230337,
+        69.003360230337,
+        148.003360230337
+      ],
+      "bounds_print": [
+        -0.0021153495890040308,
+        -0.0021153495890000097,
+        -0.0021153495890053396,
+        188.00211534958902,
+        138.00211534958902,
+        40.00211534958901
+      ],
+      "volume_mm3": 108841.87083756053,
+      "mass_g": null,
+      "note": "Tecto na mesa, interior aberto para cima. Suporte nos bosses inferiores; remover pelos grandes acessos. 4x M3x16 pelo topo dos bosses, ferramenta pelos poços de 7 mm.",
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "22_Roda_Direita",
+      "category": "IMPRIMIR_RODAS",
+      "stl": "03_STL_Para_Imprimir/22_Roda_Direita.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/22_Roda_Direita.stl",
+      "step": "02_Projeto_Editavel/22_Roda_Direita.step",
+      "bounds_assembly": [
+        -48.02377613719447,
+        -108.02377613719446,
+        1.9762238628055357,
+        20.023776137194464,
+        -83.99319079352071,
+        70.02377613719446
+      ],
+      "bounds_print": [
+        -1.0000002594739987e-07,
+        -0.011412863910205483,
+        -0.015217402360900321,
+        68.0152174023609,
+        68.01141286391021,
+        24.004476677152642
+      ],
+      "volume_mm3": 31013.505989219168,
+      "mass_g": null,
+      "note": "Face exterior plana na mesa, cubo para cima. Cubo DD provisório; primeiro teste de cubo. 1x M3x20 + porca M3. 2 aneis borracha Ø4 secção por roda, diametro instalado 72.",
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "22_Roda_Esquerda",
+      "category": "IMPRIMIR_RODAS",
+      "stl": "03_STL_Para_Imprimir/22_Roda_Esquerda.stl",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/22_Roda_Esquerda.stl",
+      "step": "02_Projeto_Editavel/22_Roda_Esquerda.step",
+      "bounds_assembly": [
+        -48.02377613719447,
+        83.99319079352071,
+        1.9762238628055362,
+        20.023776137194464,
+        108.02377613719446,
+        70.02377613719446
+      ],
+      "bounds_print": [
+        -1.0000001489374188e-07,
+        -0.011412863910194429,
+        -0.015217402360899704,
+        68.01521740236089,
+        68.01141286391018,
+        24.004476677152635
+      ],
+      "volume_mm3": 31013.50598921918,
+      "mass_g": null,
+      "note": "Face exterior plana na mesa, cubo para cima. Cubo DD provisório; primeiro teste de cubo. 1x M3x20 + porca M3. 2 aneis borracha Ø4 secção por roda, diametro instalado 72.",
+      "print_rotation_deg": [
+        270,
+        0,
+        0
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Motor_TT_Esquerdo",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Motor_TT_Esquerdo.stl",
+      "bounds": [
+        -67.00000010000001,
+        54.74999989999999,
+        16.99999989999999,
+        3.00000010000001,
+        77.25000010000001,
+        55.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 50
+    },
+    {
+      "name": "Eixo_DD_Esquerdo",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Eixo_DD_Esquerdo.stl",
+      "bounds": [
+        -16.7500001,
+        77.24667319489615,
+        34.14667319489614,
+        -11.249999899999997,
+        95.25332680510385,
+        37.85332680510386
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Calco_inferior_motor_Esquerdo",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Calco_inferior_motor_Esquerdo.stl",
+      "bounds": [
+        -59.50000010000001,
+        54.74999989999999,
+        15.999999899999994,
+        -4.499999899999993,
+        77.25000010000001,
+        17.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Calco_superior_motor_Esquerdo",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Calco_superior_motor_Esquerdo.stl",
+      "bounds": [
+        -59.50000010000001,
+        54.74999989999999,
+        54.99999989999999,
+        -4.499999899999993,
+        77.25000010000001,
+        58.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Motor_TT_Direito",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Motor_TT_Direito.stl",
+      "bounds": [
+        -67.00000010000001,
+        -77.25000010000001,
+        16.99999989999999,
+        3.00000010000001,
+        -54.74999989999999,
+        55.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 50
+    },
+    {
+      "name": "Eixo_DD_Direito",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Eixo_DD_Direito.stl",
+      "bounds": [
+        -16.7500001,
+        -95.25332680510385,
+        34.14667319489614,
+        -11.249999899999997,
+        -77.24667319489615,
+        37.85332680510386
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Calco_inferior_motor_Direito",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Calco_inferior_motor_Direito.stl",
+      "bounds": [
+        -59.50000010000001,
+        -77.25000010000001,
+        15.999999899999994,
+        -4.499999899999993,
+        -54.74999989999999,
+        17.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Calco_superior_motor_Direito",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Calco_superior_motor_Direito.stl",
+      "bounds": [
+        -59.50000010000001,
+        -77.25000010000001,
+        54.99999989999999,
+        -4.499999899999993,
+        -54.74999989999999,
+        58.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Bateria_2S_protegida",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Bateria_2S_protegida.stl",
+      "bounds": [
+        -25.5000001,
+        -21.0000001,
+        17.9999999,
+        49.5000001,
+        21.0000001,
+        42.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 105
+    },
+    {
+      "name": "Ficha_bateria",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Ficha_bateria.stl",
+      "bounds": [
+        -39.5000001,
+        -8.000000100000003,
+        22.999999899999995,
+        -25.499999899999995,
+        8.000000100000003,
+        33.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Pastilha_PTFE_comercial",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Pastilha_PTFE_comercial.stl",
+      "bounds": [
+        69.99999989999998,
+        -10.009322707818958,
+        -0.012430887810795882,
+        90.0124308878108,
+        10.009322707818958,
+        2.0124308878107957
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Tracker_PCB_Frente",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Tracker_PCB_Frente.stl",
+      "bounds": [
+        111.29289311881342,
+        -39.00000010000003,
+        10.636038869321041,
+        125.15218623006982,
+        39.00000010000003,
+        24.495331980577422
+      ],
+      "status": "NOMINAL_FABRICANTE; FUROS_PROVISORIOS",
+      "mass_g": 7
+    },
+    {
+      "name": "Optica_Frente_0",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Frente_0.stl",
+      "bounds": [
+        109.87867955644035,
+        -36.000000100000015,
+        14.878679556440344,
+        116.94974756830584,
+        -27.999999899999985,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Frente_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Frente_1.stl",
+      "bounds": [
+        109.87867955644035,
+        -20.000000100000015,
+        14.878679556440344,
+        116.94974756830584,
+        -11.999999899999985,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Frente_2",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Frente_2.stl",
+      "bounds": [
+        109.87867955644035,
+        -4.0000001000000145,
+        14.878679556440344,
+        116.94974756830584,
+        4.0000001000000145,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Frente_3",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Frente_3.stl",
+      "bounds": [
+        109.87867955644035,
+        11.999999899999985,
+        14.878679556440344,
+        116.94974756830584,
+        20.000000100000015,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Frente_4",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Frente_4.stl",
+      "bounds": [
+        109.87867955644035,
+        27.999999899999985,
+        14.878679556440344,
+        116.94974756830584,
+        36.000000100000015,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Ficha_tracker_Frente",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Ficha_tracker_Frente.stl",
+      "bounds": [
+        115.95979787464466,
+        -9.000000100000015,
+        15.30294362515227,
+        127.27350657362943,
+        9.000000100000015,
+        26.616652324137064
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Tracker_PCB_Tras",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Tracker_PCB_Tras.stl",
+      "bounds": [
+        -125.15218623006982,
+        -39.000000100000015,
+        10.636038869321043,
+        -111.29289311881342,
+        39.000000100000044,
+        24.495331980577433
+      ],
+      "status": "NOMINAL_FABRICANTE; FUROS_PROVISORIOS",
+      "mass_g": 7
+    },
+    {
+      "name": "Optica_Tras_0",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Tras_0.stl",
+      "bounds": [
+        -116.94974756830584,
+        27.9999999,
+        14.878679556440344,
+        -109.87867955644035,
+        36.00000010000003,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Tras_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Tras_1.stl",
+      "bounds": [
+        -116.94974756830584,
+        11.999999899999999,
+        14.878679556440344,
+        -109.87867955644035,
+        20.00000010000003,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Tras_2",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Tras_2.stl",
+      "bounds": [
+        -116.94974756830584,
+        -4.000000100000001,
+        14.878679556440344,
+        -109.87867955644035,
+        4.000000100000029,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Tras_3",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Tras_3.stl",
+      "bounds": [
+        -116.94974756830584,
+        -20.0000001,
+        14.878679556440344,
+        -109.87867955644035,
+        -11.99999989999997,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Optica_Tras_4",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Optica_Tras_4.stl",
+      "bounds": [
+        -116.94974756830584,
+        -36.0000001,
+        14.878679556440344,
+        -109.87867955644035,
+        -27.99999989999997,
+        21.94974756830585
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Ficha_tracker_Tras",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Ficha_tracker_Tras.stl",
+      "bounds": [
+        -127.27350657362943,
+        -9.000000100000001,
+        15.30294362515227,
+        -115.95979787464466,
+        9.000000100000031,
+        26.616652324137064
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Eletroiman_P20_15",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Eletroiman_P20_15.stl",
+      "bounds": [
+        137.98756911218922,
+        -10.009322707818942,
+        14.999999899999995,
+        153.01243088781078,
+        10.009322707818942,
+        35.01243088781078
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 40
+    },
+    {
+      "name": "Anilha_termica_magneto",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Anilha_termica_magneto.stl",
+      "bounds": [
+        135.9937845060946,
+        -5.004661403909473,
+        19.999999899999995,
+        138.0062154939054,
+        5.004661403909473,
+        30.00621549390539
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Microswitch_Esquerdo",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Microswitch_Esquerdo.stl",
+      "bounds": [
+        137.9999999,
+        25.9999999,
+        40.9999999,
+        150.0000001,
+        40.0000001,
+        51.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 5
+    },
+    {
+      "name": "Alavanca_comprimida_Esquerdo",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Alavanca_comprimida_Esquerdo.stl",
+      "bounds": [
+        143.9999999,
+        31.4999999,
+        44.9999999,
+        153.0000001,
+        34.5000001,
+        46.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Microswitch_Direito",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Microswitch_Direito.stl",
+      "bounds": [
+        137.9999999,
+        -40.0000001,
+        40.9999999,
+        150.0000001,
+        -25.999999899999995,
+        51.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 5
+    },
+    {
+      "name": "Alavanca_comprimida_Direito",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Alavanca_comprimida_Direito.stl",
+      "bounds": [
+        143.9999999,
+        -34.5000001,
+        44.9999999,
+        153.0000001,
+        -31.4999999,
+        46.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "HC_SR04_PCB",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_HC_SR04_PCB.stl",
+      "bounds": [
+        110.1986325133408,
+        -22.500000100000015,
+        76.99999989999998,
+        111.8013674866592,
+        22.500000100000015,
+        97.00000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 8
+    },
+    {
+      "name": "HC_capsula_-13",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_HC_capsula_-13.stl",
+      "bounds": [
+        111.79005526975136,
+        -21.007458186255164,
+        78.99999989999999,
+        123.80994473024863,
+        -4.992541813744836,
+        95.00994473024863
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "HC_capsula_13",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_HC_capsula_13.stl",
+      "bounds": [
+        111.79005526975136,
+        4.992541813744836,
+        78.99999989999999,
+        123.80994473024863,
+        21.007458186255164,
+        95.00994473024863
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Ficha_HC_SR04",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Ficha_HC_SR04.stl",
+      "bounds": [
+        110.9999999,
+        -6.0000001,
+        72.9999999,
+        120.0000001,
+        6.0000001,
+        79.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11A_Bandeja_Buck_Motores_PCB_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11A_Bandeja_Buck_Motores_PCB_REF.stl",
+      "bounds": [
+        -82.00000010000002,
+        -58.000000100000015,
+        72.9985082054627,
+        -21.999999899999985,
+        -25.999999899999985,
+        74.6014917945373
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 20
+    },
+    {
+      "name": "11A_Bandeja_Buck_Motores_COMPONENTES_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11A_Bandeja_Buck_Motores_COMPONENTES_REF.stl",
+      "bounds": [
+        -78.00000010000002,
+        -54.000000100000015,
+        74.59999989999997,
+        -25.999999899999985,
+        -29.999999899999985,
+        93.00000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11A_Bandeja_Buck_Motores_FICHA_-1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11A_Bandeja_Buck_Motores_FICHA_-1.stl",
+      "bounds": [
+        -82.0000001,
+        -52.0000001,
+        74.5999999,
+        -74.9999999,
+        -31.9999999,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11A_Bandeja_Buck_Motores_FICHA_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11A_Bandeja_Buck_Motores_FICHA_1.stl",
+      "bounds": [
+        -29.0000001,
+        -52.0000001,
+        74.5999999,
+        -21.9999999,
+        -31.9999999,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11B_Bandeja_Buck_5V_PCB_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11B_Bandeja_Buck_5V_PCB_REF.stl",
+      "bounds": [
+        -82.00000010000002,
+        25.999999899999985,
+        72.9985082054627,
+        -21.999999899999985,
+        58.000000100000015,
+        74.6014917945373
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 20
+    },
+    {
+      "name": "11B_Bandeja_Buck_5V_COMPONENTES_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11B_Bandeja_Buck_5V_COMPONENTES_REF.stl",
+      "bounds": [
+        -78.00000010000002,
+        29.999999899999985,
+        74.59999989999997,
+        -25.999999899999985,
+        54.000000100000015,
+        93.00000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11B_Bandeja_Buck_5V_FICHA_-1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11B_Bandeja_Buck_5V_FICHA_-1.stl",
+      "bounds": [
+        -82.0000001,
+        31.9999999,
+        74.5999999,
+        -74.9999999,
+        52.0000001,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11B_Bandeja_Buck_5V_FICHA_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11B_Bandeja_Buck_5V_FICHA_1.stl",
+      "bounds": [
+        -29.0000001,
+        31.9999999,
+        74.5999999,
+        -21.9999999,
+        52.0000001,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11C_Bandeja_Boost_12V_PCB_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11C_Bandeja_Boost_12V_PCB_REF.stl",
+      "bounds": [
+        -6.000000100000008,
+        -58.00000010000001,
+        72.9985082054627,
+        54.00000010000001,
+        -25.99999989999999,
+        74.6014917945373
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 20
+    },
+    {
+      "name": "11C_Bandeja_Boost_12V_COMPONENTES_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11C_Bandeja_Boost_12V_COMPONENTES_REF.stl",
+      "bounds": [
+        -2.0000001000000145,
+        -54.000000100000015,
+        74.59999989999999,
+        50.000000100000015,
+        -29.999999899999985,
+        93.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11C_Bandeja_Boost_12V_FICHA_-1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11C_Bandeja_Boost_12V_FICHA_-1.stl",
+      "bounds": [
+        -6.0000001,
+        -52.0000001,
+        74.5999999,
+        1.0000001000000003,
+        -31.9999999,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11C_Bandeja_Boost_12V_FICHA_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11C_Bandeja_Boost_12V_FICHA_1.stl",
+      "bounds": [
+        46.9999999,
+        -52.0000001,
+        74.5999999,
+        54.0000001,
+        -31.9999999,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Cytron_MDD3A_PCB",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Cytron_MDD3A_PCB.stl",
+      "bounds": [
+        -0.13000010000000906,
+        21.169999899999993,
+        68.99801097395027,
+        48.130000100000004,
+        62.83000010000001,
+        70.60198902604972
+      ],
+      "status": "PLANTA_E_FUROS_DESENHO_FABRICANTE",
+      "mass_g": 15
+    },
+    {
+      "name": "Cytron_MDD3A_componentes",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Cytron_MDD3A_componentes.stl",
+      "bounds": [
+        3.869999899999993,
+        25.169999899999993,
+        70.59999989999999,
+        44.130000100000004,
+        58.83000010000001,
+        84.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "MDD3A_bornes",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_MDD3A_bornes.stl",
+      "bounds": [
+        36.12999989999999,
+        25.6699999,
+        70.59999989999999,
+        48.130000100000004,
+        58.33000010000001,
+        80.6000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11D_Bandeja_MOSFET_Diodo_PCB_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11D_Bandeja_MOSFET_Diodo_PCB_REF.stl",
+      "bounds": [
+        63.99999989999997,
+        -49.00000010000003,
+        72.9985082054627,
+        90.00000010000002,
+        -22.99999989999997,
+        74.6014917945373
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 8
+    },
+    {
+      "name": "11D_Bandeja_MOSFET_Diodo_COMPONENTES_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11D_Bandeja_MOSFET_Diodo_COMPONENTES_REF.stl",
+      "bounds": [
+        67.9999999,
+        -45.0000001,
+        74.5999999,
+        86.0000001,
+        -26.9999999,
+        85.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11D_Bandeja_MOSFET_Diodo_FICHA_-1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11D_Bandeja_MOSFET_Diodo_FICHA_-1.stl",
+      "bounds": [
+        63.9999999,
+        -43.0000001,
+        74.5999999,
+        71.0000001,
+        -28.9999999,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11D_Bandeja_MOSFET_Diodo_FICHA_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11D_Bandeja_MOSFET_Diodo_FICHA_1.stl",
+      "bounds": [
+        82.9999999,
+        -43.0000001,
+        74.5999999,
+        90.0000001,
+        -28.9999999,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Interruptor_principal",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Interruptor_principal.stl",
+      "bounds": [
+        55.9999999,
+        63.9999999,
+        67.9999999,
+        68.0000001,
+        76.0000001,
+        86.0000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 4
+    },
+    {
+      "name": "Porta_fusivel",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Porta_fusivel.stl",
+      "bounds": [
+        73.49487246569957,
+        61.993162966704055,
+        72.49999989999999,
+        84.50512753430043,
+        80.00683703329594,
+        83.50683703329594
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 5
+    },
+    {
+      "name": "11E_Bandeja_Distribuicao_PCB_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11E_Bandeja_Distribuicao_PCB_REF.stl",
+      "bounds": [
+        68.99999989999998,
+        15.999999899999985,
+        72.9985082054627,
+        87.00000010000002,
+        38.000000100000015,
+        74.6014917945373
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11E_Bandeja_Distribuicao_COMPONENTES_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11E_Bandeja_Distribuicao_COMPONENTES_REF.stl",
+      "bounds": [
+        72.99999989999999,
+        19.999999899999995,
+        74.59999989999999,
+        83.00000010000001,
+        34.0000001,
+        87.00000010000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11E_Bandeja_Distribuicao_FICHA_-1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11E_Bandeja_Distribuicao_FICHA_-1.stl",
+      "bounds": [
+        68.9999999,
+        21.9999999,
+        74.5999999,
+        76.0000001,
+        32.0000001,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "11E_Bandeja_Distribuicao_FICHA_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_11E_Bandeja_Distribuicao_FICHA_1.stl",
+      "bounds": [
+        79.9999999,
+        21.9999999,
+        74.5999999,
+        87.0000001,
+        32.0000001,
+        82.60000009999999
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Grove_Shield_PCB",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Grove_Shield_PCB.stl",
+      "bounds": [
+        -62.00000010000002,
+        -28.00000010000002,
+        114.9985082054627,
+        -5.999999899999981,
+        28.00000010000002,
+        116.6014917945373
+      ],
+      "status": "56x56_NOMINAL; FUROS_PROVISORIOS",
+      "mass_g": 15
+    },
+    {
+      "name": "Grove_fichas_-22",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Grove_fichas_-22.stl",
+      "bounds": [
+        -58.000000100000015,
+        -27.000000100000015,
+        116.59999989999999,
+        -9.999999899999986,
+        -16.999999899999985,
+        126.6000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Grove_fichas_22",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Grove_fichas_22.stl",
+      "bounds": [
+        -58.000000100000015,
+        16.999999899999985,
+        116.59999989999999,
+        -9.999999899999986,
+        27.000000100000015,
+        126.6000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Header_Pico_-10",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Header_Pico_-10.stl",
+      "bounds": [
+        -58.000000100000015,
+        -11.500000100000014,
+        116.59999989999999,
+        -9.999999899999986,
+        -8.499999899999986,
+        127.6000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Header_Pico_10",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Header_Pico_10.stl",
+      "bounds": [
+        -58.000000100000015,
+        8.499999899999986,
+        116.59999989999999,
+        -9.999999899999986,
+        11.500000100000014,
+        127.6000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Pico_PCB",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Pico_PCB.stl",
+      "bounds": [
+        -59.500000100000015,
+        -10.500000100000014,
+        127.59999989999999,
+        -8.499999899999986,
+        10.500000100000014,
+        128.6000001
+      ],
+      "status": "51x21_FABRICANTE",
+      "mass_g": 4
+    },
+    {
+      "name": "Pico_componentes",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Pico_componentes.stl",
+      "bounds": [
+        -57.5000001,
+        -8.000000100000001,
+        128.5999999,
+        -10.499999899999999,
+        8.000000100000001,
+        131.6000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "Ficha_USB_ligada",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Ficha_USB_ligada.stl",
+      "bounds": [
+        -81.50000010000002,
+        -6.000000100000029,
+        127.59999989999997,
+        -56.49999989999997,
+        6.000000100000029,
+        135.60000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "13_Bandeja_Interface_ADC_PCB_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_13_Bandeja_Interface_ADC_PCB_REF.stl",
+      "bounds": [
+        15.99999989999998,
+        -18.000000100000022,
+        118.9985082054627,
+        70.00000010000002,
+        18.000000100000022,
+        120.6014917945373
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 12
+    },
+    {
+      "name": "13_Bandeja_Interface_ADC_COMPONENTES_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_13_Bandeja_Interface_ADC_COMPONENTES_REF.stl",
+      "bounds": [
+        19.99999989999997,
+        -14.000000100000028,
+        120.59999989999997,
+        66.00000010000002,
+        14.000000100000028,
+        137.00000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "13_Bandeja_Interface_ADC_FICHA_-1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_13_Bandeja_Interface_ADC_FICHA_-1.stl",
+      "bounds": [
+        15.999999899999986,
+        -12.000000100000014,
+        120.59999989999999,
+        23.000000100000015,
+        12.000000100000014,
+        128.60000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "13_Bandeja_Interface_ADC_FICHA_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_13_Bandeja_Interface_ADC_FICHA_1.stl",
+      "bounds": [
+        62.999999899999985,
+        -12.000000100000014,
+        120.59999989999999,
+        70.00000010000001,
+        12.000000100000014,
+        128.60000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "18_Bandeja_Buzzer_PCB_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_18_Bandeja_Buzzer_PCB_REF.stl",
+      "bounds": [
+        -88.00000010000002,
+        26.999999899999978,
+        118.9985082054627,
+        -69.99999989999998,
+        45.00000010000002,
+        120.6014917945373
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 4
+    },
+    {
+      "name": "18_Bandeja_Buzzer_COMPONENTES_REF",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_18_Bandeja_Buzzer_COMPONENTES_REF.stl",
+      "bounds": [
+        -84.00000010000001,
+        30.999999899999985,
+        120.59999989999999,
+        -73.99999989999999,
+        41.000000100000015,
+        131.00000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "18_Bandeja_Buzzer_FICHA_-1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_18_Bandeja_Buzzer_FICHA_-1.stl",
+      "bounds": [
+        -88.00000010000001,
+        32.999999899999985,
+        120.59999989999999,
+        -80.99999989999999,
+        39.000000100000015,
+        128.60000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "18_Bandeja_Buzzer_FICHA_1",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_18_Bandeja_Buzzer_FICHA_1.stl",
+      "bounds": [
+        -77.00000010000001,
+        32.999999899999985,
+        120.59999989999999,
+        -69.99999989999999,
+        39.000000100000015,
+        128.60000010000002
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 0
+    },
+    {
+      "name": "VS1838B",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_VS1838B.stl",
+      "bounds": [
+        85.9999999,
+        39.2499999,
+        118.4999999,
+        88.0000001,
+        44.7500001,
+        125.5000001
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 1
+    },
+    {
+      "name": "Borracha_Esquerda_14",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Borracha_Esquerda_14.stl",
+      "bounds": [
+        -50.00000010000001,
+        95.9552490638812,
+        -0.03356148814818395,
+        22.0447509361188,
+        100.0447509361188,
+        72.03356148814818
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 3
+    },
+    {
+      "name": "Borracha_Esquerda_20",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Borracha_Esquerda_20.stl",
+      "bounds": [
+        -50.00000010000001,
+        101.9552490638812,
+        -0.03356148814818395,
+        22.0447509361188,
+        106.0447509361188,
+        72.03356148814818
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 3
+    },
+    {
+      "name": "Borracha_Direita_14",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Borracha_Direita_14.stl",
+      "bounds": [
+        -50.000000100000015,
+        -100.0447509361188,
+        -0.033561488148192244,
+        22.044750936118806,
+        -95.9552490638812,
+        72.03356148814818
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 3
+    },
+    {
+      "name": "Borracha_Direita_20",
+      "category": "REFERENCIAS_NAO_IMPRIMIR",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/REF_Borracha_Direita_20.stl",
+      "bounds": [
+        -50.000000100000015,
+        -106.0447509361188,
+        -0.033561488148192244,
+        22.044750936118806,
+        -101.9552490638812,
+        72.03356148814818
+      ],
+      "status": "PROVISORIO",
+      "mass_g": 3
+    }
+  ],
+  "joints": [
+    {
+      "nome": "Motor Esquerdo",
+      "pecas": [
+        "01_Chassis",
+        "03_Suporte_Motor_Esquerdo"
+      ],
+      "pontos": [
+        [
+          -74.0,
+          66,
+          53
+        ],
+        [
+          10.0,
+          66,
+          53
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 escareado + porca M3 cativa"
+    },
+    {
+      "nome": "Motor Direito",
+      "pecas": [
+        "01_Chassis",
+        "03_Suporte_Motor_Direito"
+      ],
+      "pontos": [
+        [
+          -74.0,
+          -66,
+          53
+        ],
+        [
+          10.0,
+          -66,
+          53
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 escareado + porca M3 cativa"
+    },
+    {
+      "nome": "Bateria",
+      "pecas": [
+        "01_Chassis",
+        "09_Bandeja_Bateria"
+      ],
+      "pontos": [
+        [
+          -19.5,
+          -26.0,
+          53
+        ],
+        [
+          43.5,
+          -26.0,
+          53
+        ],
+        [
+          -19.5,
+          26.0,
+          53
+        ],
+        [
+          43.5,
+          26.0,
+          53
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 escareado + porca cativa de insercao lateral"
+    },
+    {
+      "nome": "Patim",
+      "pecas": [
+        "01_Chassis",
+        "15_Patim"
+      ],
+      "pontos": [
+        [
+          70,
+          0,
+          53
+        ],
+        [
+          90,
+          0,
+          53
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 escareado + porca cativa"
+    },
+    {
+      "nome": "Guia Frente",
+      "pecas": [
+        "01_Chassis",
+        "05_Guia_Linha_Frente"
+      ],
+      "pontos": [
+        [
+          94,
+          -46,
+          53
+        ],
+        [
+          94,
+          46,
+          53
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 escareado + porca cativa de insercao lateral"
+    },
+    {
+      "nome": "Altura sensor Frente",
+      "pecas": [
+        "05_Guia_Linha_Frente",
+        "06_Portasensor_45_Frente"
+      ],
+      "pontos": [
+        [
+          106,
+          -46,
+          32
+        ],
+        [
+          106,
+          -46,
+          40
+        ],
+        [
+          106,
+          46,
+          32
+        ],
+        [
+          106,
+          46,
+          40
+        ]
+      ],
+      "eixo": [
+        1,
+        0,
+        0
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x16 + porca cativa + anilhas"
+    },
+    {
+      "nome": "Guia Tras",
+      "pecas": [
+        "01_Chassis",
+        "05_Guia_Linha_Tras"
+      ],
+      "pontos": [
+        [
+          -94,
+          46,
+          53
+        ],
+        [
+          -94,
+          -46,
+          53
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 escareado + porca cativa de insercao lateral"
+    },
+    {
+      "nome": "Altura sensor Tras",
+      "pecas": [
+        "05_Guia_Linha_Tras",
+        "06_Portasensor_45_Tras"
+      ],
+      "pontos": [
+        [
+          -106,
+          46,
+          32
+        ],
+        [
+          -106,
+          46,
+          40
+        ],
+        [
+          -106,
+          -46,
+          32
+        ],
+        [
+          -106,
+          -46,
+          40
+        ]
+      ],
+      "eixo": [
+        -1,
+        0,
+        0
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x16 + porca cativa + anilhas"
+    },
+    {
+      "nome": "Nose",
+      "pecas": [
+        "01_Chassis",
+        "07_Suporte_Eletroiman"
+      ],
+      "pontos": [
+        [
+          94,
+          -54,
+          53
+        ],
+        [
+          94,
+          54,
+          53
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 escareado + porca cativa"
+    },
+    {
+      "nome": "Contacto Esquerdo",
+      "pecas": [
+        "07_Suporte_Eletroiman",
+        "14_Suporte_Microswitch_Esquerdo"
+      ],
+      "pontos": [
+        [
+          131,
+          28,
+          31
+        ],
+        [
+          131,
+          38,
+          31
+        ]
+      ],
+      "eixo": [
+        1,
+        0,
+        0
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 + porca cativa; 2x M2x12 na placa"
+    },
+    {
+      "nome": "Contacto Direito",
+      "pecas": [
+        "07_Suporte_Eletroiman",
+        "14_Suporte_Microswitch_Direito"
+      ],
+      "pontos": [
+        [
+          131,
+          -38,
+          31
+        ],
+        [
+          131,
+          -28,
+          31
+        ]
+      ],
+      "eixo": [
+        1,
+        0,
+        0
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x12 + porca cativa; 2x M2x12 na placa"
+    },
+    {
+      "nome": "HC base",
+      "pecas": [
+        "01_Chassis",
+        "08_Suporte_HC_SR04"
+      ],
+      "pontos": [
+        [
+          99,
+          -23,
+          57
+        ],
+        [
+          99,
+          23,
+          57
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "2x M3x10 + anilhamento 1 mm + porca na base"
+    },
+    {
+      "nome": "11A_Bandeja_Buck_Motores",
+      "pecas": [
+        "01_Chassis",
+        "11A_Bandeja_Buck_Motores"
+      ],
+      "pontos": [
+        [
+          -76.0,
+          -62.0,
+          58
+        ],
+        [
+          -76.0,
+          -22.0,
+          58
+        ],
+        [
+          -28.0,
+          -62.0,
+          58
+        ],
+        [
+          -28.0,
+          -22.0,
+          58
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + anilhamento 1 mm + porca M3 cativa; 4x M2x12 + nylon 4 mm + porca M2 (PCB provisoria)"
+    },
+    {
+      "nome": "11B_Bandeja_Buck_5V",
+      "pecas": [
+        "01_Chassis",
+        "11B_Bandeja_Buck_5V"
+      ],
+      "pontos": [
+        [
+          -76.0,
+          22.0,
+          58
+        ],
+        [
+          -76.0,
+          62.0,
+          58
+        ],
+        [
+          -28.0,
+          22.0,
+          58
+        ],
+        [
+          -28.0,
+          62.0,
+          58
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + anilhamento 1 mm + porca M3 cativa; 4x M2x12 + nylon 4 mm + porca M2 (PCB provisoria)"
+    },
+    {
+      "nome": "11C_Bandeja_Boost_12V",
+      "pecas": [
+        "01_Chassis",
+        "11C_Bandeja_Boost_12V"
+      ],
+      "pontos": [
+        [
+          0.0,
+          -62.0,
+          58
+        ],
+        [
+          0.0,
+          -22.0,
+          58
+        ],
+        [
+          48.0,
+          -62.0,
+          58
+        ],
+        [
+          48.0,
+          -22.0,
+          58
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + anilhamento 1 mm + porca M3 cativa; 4x M2x12 + nylon 4 mm + porca M2 (PCB provisoria)"
+    },
+    {
+      "nome": "MDD placa",
+      "pecas": [
+        "12_Suporte_MDD3A"
+      ],
+      "pontos": [
+        [
+          2.41,
+          23.71,
+          61
+        ],
+        [
+          2.41,
+          60.29,
+          61
+        ],
+        [
+          45.59,
+          23.71,
+          61
+        ],
+        [
+          45.59,
+          60.29,
+          61
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + porca cativa; 2x M3x8 + anilhamento 1 mm + porca para bandeja"
+    },
+    {
+      "nome": "11D_Bandeja_MOSFET_Diodo",
+      "pecas": [
+        "01_Chassis",
+        "11D_Bandeja_MOSFET_Diodo"
+      ],
+      "pontos": [
+        [
+          70.0,
+          -53.0,
+          58
+        ],
+        [
+          70.0,
+          -19.0,
+          58
+        ],
+        [
+          84.0,
+          -53.0,
+          58
+        ],
+        [
+          84.0,
+          -19.0,
+          58
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + anilhamento 1 mm + porca M3 cativa; 4x M2x12 + nylon 4 mm + porca M2 (PCB provisoria)"
+    },
+    {
+      "nome": "11E_Bandeja_Distribuicao",
+      "pecas": [
+        "01_Chassis",
+        "11E_Bandeja_Distribuicao"
+      ],
+      "pontos": [
+        [
+          75.0,
+          12.0,
+          58
+        ],
+        [
+          75.0,
+          42.0,
+          58
+        ],
+        [
+          81.0,
+          12.0,
+          58
+        ],
+        [
+          81.0,
+          42.0,
+          58
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + anilhamento 1 mm + porca M3 cativa; 4x M2x12 + nylon 4 mm + porca M2 (PCB provisoria)"
+    },
+    {
+      "nome": "Coluna 1",
+      "pecas": [
+        "01_Chassis",
+        "16_Espacador_01",
+        "02_Deck_Servico"
+      ],
+      "pontos": [
+        [
+          -92,
+          -68,
+          57
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "1x M3x55 + porca + 2 anilhas"
+    },
+    {
+      "nome": "Coluna 2",
+      "pecas": [
+        "01_Chassis",
+        "16_Espacador_02",
+        "02_Deck_Servico"
+      ],
+      "pontos": [
+        [
+          -92,
+          68,
+          57
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "1x M3x55 + porca + 2 anilhas"
+    },
+    {
+      "nome": "Coluna 3",
+      "pecas": [
+        "01_Chassis",
+        "16_Espacador_03",
+        "02_Deck_Servico"
+      ],
+      "pontos": [
+        [
+          92,
+          -68,
+          57
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "1x M3x55 + porca + 2 anilhas"
+    },
+    {
+      "nome": "Coluna 4",
+      "pecas": [
+        "01_Chassis",
+        "16_Espacador_04",
+        "02_Deck_Servico"
+      ],
+      "pontos": [
+        [
+          92,
+          68,
+          57
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "1x M3x55 + porca + 2 anilhas"
+    },
+    {
+      "nome": "13_Bandeja_Interface_ADC",
+      "pecas": [
+        "02_Deck_Servico",
+        "13_Bandeja_Interface_ADC"
+      ],
+      "pontos": [
+        [
+          22.0,
+          -22.0,
+          104
+        ],
+        [
+          22.0,
+          22.0,
+          104
+        ],
+        [
+          64.0,
+          -22.0,
+          104
+        ],
+        [
+          64.0,
+          22.0,
+          104
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + anilhamento 1 mm + porca M3 cativa; 4x M2x12 + nylon 4 mm + porca M2 (PCB provisoria)"
+    },
+    {
+      "nome": "18_Bandeja_Buzzer",
+      "pecas": [
+        "02_Deck_Servico",
+        "18_Bandeja_Buzzer"
+      ],
+      "pontos": [
+        [
+          -82.0,
+          23.0,
+          104
+        ],
+        [
+          -82.0,
+          49.0,
+          104
+        ],
+        [
+          -76.0,
+          23.0,
+          104
+        ],
+        [
+          -76.0,
+          49.0,
+          104
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x12 + anilhamento 1 mm + porca M3 cativa; 4x M2x12 + nylon 4 mm + porca M2 (PCB provisoria)"
+    },
+    {
+      "nome": "Tampa",
+      "pecas": [
+        "02_Deck_Servico",
+        "21_Carcaca_Tampa"
+      ],
+      "pontos": [
+        [
+          -81,
+          -61,
+          103
+        ],
+        [
+          -81,
+          61,
+          103
+        ],
+        [
+          81,
+          -61,
+          103
+        ],
+        [
+          81,
+          61,
+          103
+        ]
+      ],
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "diametro": 3.4,
+      "fixacao": "4x M3x16 + porca cativa no deck; ferramenta Ø5 pelos poços Ø7"
+    }
+  ],
+  "keepouts": [
+    {
+      "nome": "Extracao_bateria_para_tras",
+      "ignorar": [
+        "09_Bandeja_Bateria",
+        "Bateria_2S_protegida",
+        "Ficha_bateria",
+        "06_Portasensor_45_Tras",
+        "Tracker_PCB_Tras",
+        "Ficha_tracker_Tras",
+        "Optica_Tras_0",
+        "Optica_Tras_1",
+        "Optica_Tras_2",
+        "Optica_Tras_3",
+        "Optica_Tras_4"
+      ],
+      "condicao": "desligar ficha, abrir correias e retirar cassete IR traseira (4 M3); chassis e guia ficam montados",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Extracao_bateria_para_tras.stl"
+    },
+    {
+      "nome": "Troca_tracker_Frente",
+      "ignorar": [
+        "Tracker_PCB_Frente"
+      ],
+      "condicao": "soltar os 2 parafusos da placa; desligar a ficha",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Troca_tracker_Frente.stl"
+    },
+    {
+      "nome": "Troca_tracker_Tras",
+      "ignorar": [
+        "Tracker_PCB_Tras"
+      ],
+      "condicao": "soltar os 2 parafusos da placa; desligar a ficha",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Troca_tracker_Tras.stl"
+    },
+    {
+      "nome": "Face_iman_contacto",
+      "ignorar": [],
+      "condicao": "caixa encosta pela frente; centro de chapa a medir",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Face_iman_contacto.stl"
+    },
+    {
+      "nome": "Curva_cabos_11A_Bandeja_Buck_Motores",
+      "ignorar": [],
+      "condicao": "reserva superior para raios de curva aproximados; medir fichas reais",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Curva_cabos_11A_Bandeja_Buck_Motores.stl"
+    },
+    {
+      "nome": "Curva_cabos_11B_Bandeja_Buck_5V",
+      "ignorar": [],
+      "condicao": "reserva superior para raios de curva aproximados; medir fichas reais",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Curva_cabos_11B_Bandeja_Buck_5V.stl"
+    },
+    {
+      "nome": "Curva_cabos_11C_Bandeja_Boost_12V",
+      "ignorar": [],
+      "condicao": "reserva superior para raios de curva aproximados; medir fichas reais",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Curva_cabos_11C_Bandeja_Boost_12V.stl"
+    },
+    {
+      "nome": "Acesso_USB_Pico",
+      "ignorar": [
+        "Ficha_USB_ligada"
+      ],
+      "condicao": "USB traseiro; ajustar orientacao exacta do shield",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Acesso_USB_Pico.stl"
+    },
+    {
+      "nome": "Acesso_BOOTSEL",
+      "ignorar": [],
+      "condicao": "pelo orificio no tecto",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Acesso_BOOTSEL.stl"
+    },
+    {
+      "nome": "Extracao_vertical_tampa",
+      "ignorar": [],
+      "condicao": "subir tampa 45 mm depois de retirar 4 parafusos",
+      "visual_mesh": "04_Visualizacao/Malhas_Apenas_Visualizacao/TOOL_Extracao_vertical_tampa.stl"
+    }
+  ]
+}
