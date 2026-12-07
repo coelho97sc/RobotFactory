@@ -1,0 +1,22 @@
+{
+  "_leia": "mm. Eixos: X para a frente, Y para a esquerda, Z para cima. Origem no chão, por baixo do centro do eixo das rodas. 'fonte' diz de onde vem cada valor: REGULAMENTO, FABRICANTE, V2 (herdado de parametros_v2.json, provisório) ou PROVISORIO (a medir).",
+  "roda": {"diametro": 66, "largura": 26, "folga": 3, "fonte": "PROVISORIO: rodas amarelas TT, medir"},
+  "motor": {"comprimento": 70, "largura": 23, "altura": 37, "veio_da_frente": 17, "veio_d": 5.4, "veio_planos": 3.7, "veio_saida": 9, "encoder_comprimento": 14, "encoder_d": 24, "y_interior": 4, "fonte": "PROVISORIO: corpo TT tipico; DFRobot FIT0458 com encoder atras; medir quando chegarem"},
+  "base": {"espessura": 4, "z_baixo": 10.5, "x_tras": -75, "x_frente": 72, "largura": 112, "corte_roda_x": 37, "corte_roda_y": 27, "fonte": "projeto"},
+  "linha": {"pcb_y": 78, "pcb_x": 18, "pcb_esp": 1.6, "comp_altura": 4, "furo_d": 3, "furos_y": 25.5, "altura_face": 6, "x_frente": 61, "x_tras": -61, "fonte": "FABRICANTE Waveshare Tracker 78x18, furos a 26,25 das pontas; altura ao chao PROVISORIO"},
+  "rodizio": {"esfera_d": 12.7, "x_frente": 40, "x_tras": -40, "fonte": "esfera de aco 1/2 polegada, projeto"},
+  "iman": {"d": 20, "comprimento": 15, "z_centro": 15, "face_x": 91, "rosca": 4, "curso": 5, "fonte": "P20/15 nominal; z_centro estimado pela figura 5.1 do REGULAMENTO (chapa em baixo da face), medir"},
+  "nariz": {"x": 72, "espessura": 4, "largura": 100, "z_baixo": 6, "z_cima": 60, "fonte": "projeto"},
+  "micro": {"corpo": [6.4, 20, 10], "furos_passo": 9.5, "furo_d": 2.2, "y": 32, "z": 30, "fonte": "PROVISORIO: microswitch KW11 com rolete, medir os do robo antigo"},
+  "sonar": {"pcb": [45, 20, 1.6], "transdutor_d": 16, "transdutor_h": 12, "transdutor_passo": 26, "furos": [41, 17], "z": 48, "fonte": "PROVISORIO: HC-SR04 tipico"},
+  "bateria": {"dim": [76, 41, 21], "x": -10, "fonte": "PROVISORIO: suporte 2x18650 lado a lado do robo antigo, medir"},
+  "deck_bateria": {"z": 52, "espessura": 3, "x": [-62, 42], "largura": 54},
+  "deck_topo": {"z": 80, "espessura": 3, "x": [-72, 58], "largura": 112},
+  "p4d": {"dim": [77, 55, 1.6], "furo_d": 3.2, "furo_margem": 3.5, "altura_pico": 18, "afastadores": 6, "x": -8, "fonte": "FABRICANTE 77x55, furos M3; posicao dos furos PROVISORIO (assumidos a 3,5 dos cantos)"},
+  "colunas": {"d": 9, "x": 50, "y": 47},
+  "ir": {"dim": [6, 5, 7], "lente_d": 5, "x": -60, "fonte": "VS1838B tipico"},
+  "m3": {"passagem": 3.4, "porca": 5.7},
+  "caixa": {"dim": [60, 90, 60], "pes": 5, "chapa": [80, 20], "fonte": "REGULAMENTO 2027 secção 5"},
+  "ranhura": {"largura": 130, "pilar": [70, 20, 65], "parede": 130, "fonte": "REGULAMENTO 2027 figura 4.3"},
+  "pista": {"linha": 24, "fonte": "REGULAMENTO / Track2023_24mm.svg"}
+}

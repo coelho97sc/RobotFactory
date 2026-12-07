@@ -21,7 +21,11 @@ p4d = Pico4Drive()
 linhas = Linhas(p4d)
 garra = Garra(p4d)
 sinais = Sinais()
-mov = Movimento(p4d, linhas, garra)
+enc = None
+if config.USAR_ENCODERS:
+    from encoders import Encoder
+    enc = (Encoder(config.ENC_ESQ, config.ENC_INVERTE_ESQ), Encoder(config.ENC_DIR, config.ENC_INVERTE_DIR))
+mov = Movimento(p4d, linhas, garra, enc)
 
 ESTADO_INICIAL = ("M1", mapa.N)     # PROVISORIO: onde o robô começa na zona verde
 
@@ -82,18 +86,23 @@ def ronda1(esperar_ir):
     sinais.bips(3)
 
 
-try:
-    modo = escolher_modo()
-    if modo == 1:
-        calibrar()
-    elif modo == 2:
-        mostrar()
-    elif modo == 3:
-        ronda1(esperar_ir=False)
-    elif modo == 4:
-        ronda1(esperar_ir=True)
-except ErroMovimento as e:
-    print("ERRO:", e)
-    sinais.erro()
-finally:
-    p4d.parar_tudo()
+def main():
+    try:
+        modo = escolher_modo()
+        if modo == 1:
+            calibrar()
+        elif modo == 2:
+            mostrar()
+        elif modo == 3:
+            ronda1(esperar_ir=False)
+        elif modo == 4:
+            ronda1(esperar_ir=True)
+    except ErroMovimento as e:
+        print("ERRO:", e)
+        sinais.erro()
+    finally:
+        p4d.parar_tudo()
+
+
+if __name__ == "__main__":
+    main()

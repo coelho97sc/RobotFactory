@@ -56,8 +56,12 @@ testes_pc/         testes da lógica no PC:  python testes_pc/test_logica.py
 - **Arranque IR:** a saída do VS1838B está em alto quando não há sinal, tal como a linha de repouso da UART. Liga diretamente ao GP1, sem inversor.
 - **Pinos em falta:** as UART do MicroPython exigem um pino TX. A UART1 do AVR usa GP20 como TX "falso", que é logo devolvido ao multiplexer. A UART0 do IR usa GP0, que fica sem ligação.
 
+- **Encoders (`USAR_ENCODERS`):** com eles, o robô anda as distâncias curtas (centrar no cruzamento) por contagem, trava perto do fim e roda no lugar sem fugir do cruzamento, mesmo com motores diferentes. Sem eles (`False`) tudo funciona por tempo, com `VEL_MM_S_A_1` medido no t07.
+- **Acerto automático dos motores:** enquanto segue a linha, o robô aprende qual motor é mais fraco e compensa em todos os movimentos.
+- **Simulador:** `09_Simulador` corre este firmware sem alterações numa pista virtual. Ver `09_Simulador/README.md` e `REGISTO.md`.
+
 ## Por fazer
 
 - Rondas 2 e 3: máquinas (tempo de processamento), prioridades por cor e bónus da docking station.
-- Encoders para `empurrar_ate_fundo` e `_andar_mm`, que por agora usam tempo.
-- Ligar ao simulador SimTwo por *hardware-in-the-loop*, para testar a estratégia sem pista.
+- Encoders também em `empurrar_ate_fundo` (parar quando as rodas param), que por agora usa tempo.
+- Ligar ao SimTwo por *hardware-in-the-loop*, para testar com a física do SimTwo.

@@ -44,8 +44,18 @@ def contar_pretos(norm, limiar):
 
 
 def e_cruzamento(norm, limiar, minimo):
-    """Linha perpendicular por baixo do sensor: muitos sensores pretos ao mesmo tempo."""
-    return contar_pretos(norm, limiar) >= minimo
+    """Linha perpendicular por baixo do sensor: muitos sensores pretos ao mesmo tempo,
+    ou o do meio e uma das pontas (cruzamento em T, só com ramo para um lado)."""
+    if contar_pretos(norm, limiar) >= minimo:
+        return True
+    meio = norm[len(norm) // 2] >= limiar
+    return meio and (norm[0] >= limiar or norm[-1] >= limiar)
+
+
+def confiavel(norm, limiar, maximo=2):
+    """A posição só é de confiança quando a linha cobre no máximo 2 sensores.
+    Com 3 ou mais pretos o sensor está em cima de um cruzamento e a média engana."""
+    return 0 < contar_pretos(norm, limiar) <= maximo
 
 
 def lados(norm, limiar):

@@ -29,6 +29,8 @@ def test_posicao_centro_e_lados():
 def test_cruzamento():
     assert e_cruzamento([1, 1, 1, 1, 0.2], 0.5, 4)
     assert not e_cruzamento([0, 1, 1, 0, 0], 0.5, 4)
+    assert e_cruzamento([0, 0, 1, 0, 1], 0.5, 4)      # T só para a direita
+    assert not e_cruzamento([1, 0, 0, 0, 0], 0.5, 4)  # linha muito à esquerda não é cruzamento
 
 
 def test_calibracao():

@@ -23,3 +23,6 @@ class Encoder:
         c = self.contagem
         self.contagem = 0
         return c
+
+    def zerar(self):
+        self.contagem = 0

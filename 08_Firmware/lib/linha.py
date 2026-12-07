@@ -1,7 +1,7 @@
 # Leitura dos dois sensores de linha (frente e trás) através da Pico4Drive.
 import json
 import config
-from linha_calc import normalizar, posicao, e_cruzamento, lados, Calibracao
+from linha_calc import normalizar, posicao, e_cruzamento, lados, confiavel, Calibracao
 
 FICHEIRO = "calib_linha.json"
 
@@ -22,6 +22,9 @@ class SensorLinha:
         return self.norm
 
     def posicao(self):
+        """Posição da linha em mm, ou None se não há linha ou se está em cima de um cruzamento."""
+        if not confiavel(self.norm, config.LINHA_LIMIAR):
+            return None
         return posicao(self.norm, config.LINHA_PASSO_MM, config.LINHA_LIMIAR)
 
     def cruzamento(self):

@@ -1,0 +1,767 @@
+[
+ {
+  "nome": "01_Base",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -75.0,
+   -56.0,
+   10.5,
+   72.0,
+   56.0,
+   14.5
+  ]
+ },
+ {
+  "nome": "02_Coluna_Central_Motores",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -50.0,
+   -4.0,
+   14.5,
+   10.0,
+   4.0,
+   52.0
+  ]
+ },
+ {
+  "nome": "03_Abracadeira_Motor_Esq",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -35.0,
+   27.0,
+   20.5,
+   -1.0,
+   29.5,
+   45.5
+  ]
+ },
+ {
+  "nome": "03_Abracadeira_Motor_Dir",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -35.0,
+   -29.5,
+   20.5,
+   -1.0,
+   -27.0,
+   45.5
+  ]
+ },
+ {
+  "nome": "04_Barra_Sensor_Frente",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   57.0,
+   -48.0,
+   11.6,
+   65.0,
+   48.0,
+   19.5
+  ]
+ },
+ {
+  "nome": "04_Barra_Sensor_Tras",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -65.0,
+   -48.0,
+   11.6,
+   -57.0,
+   48.0,
+   19.5
+  ]
+ },
+ {
+  "nome": "05_Nariz_Iman_Micro_Sonar",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   65.0,
+   -51.0,
+   6.0,
+   76.01,
+   51.0,
+   60.0
+  ]
+ },
+ {
+  "nome": "06_Afastadores_Sonar",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   64.0,
+   -22.5,
+   37.5,
+   72.0,
+   22.5,
+   58.5
+  ]
+ },
+ {
+  "nome": "07_Rodizio_Frente",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   27.99,
+   -12.01,
+   3.49,
+   52.01,
+   12.01,
+   10.51
+  ]
+ },
+ {
+  "nome": "07_Rodizio_Tras",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -52.01,
+   -12.01,
+   3.49,
+   -27.99,
+   12.01,
+   10.51
+  ]
+ },
+ {
+  "nome": "08_Coluna_1",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   45.5,
+   42.5,
+   14.5,
+   54.5,
+   51.5,
+   80.0
+  ]
+ },
+ {
+  "nome": "08_Coluna_2",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   45.5,
+   -51.5,
+   14.5,
+   54.5,
+   -42.5,
+   80.0
+  ]
+ },
+ {
+  "nome": "08_Coluna_3",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -54.5,
+   42.5,
+   14.5,
+   -45.5,
+   51.5,
+   80.0
+  ]
+ },
+ {
+  "nome": "08_Coluna_4",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -54.5,
+   -51.5,
+   14.5,
+   -45.5,
+   -42.5,
+   80.0
+  ]
+ },
+ {
+  "nome": "09_Piso_Bateria",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -62.0,
+   -27.0,
+   52.0,
+   42.0,
+   27.0,
+   55.0
+  ]
+ },
+ {
+  "nome": "10_Piso_Topo",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -72.0,
+   -56.0,
+   80.0,
+   58.0,
+   56.0,
+   83.0
+  ]
+ },
+ {
+  "nome": "11_Afastadores_Pico4Drive",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -46.0,
+   -27.0,
+   83.0,
+   30.0,
+   27.0,
+   89.0
+  ]
+ },
+ {
+  "nome": "12_Mastro_IR",
+  "grupo": "IMPRIMIR_ESTRUTURA",
+  "cor": [
+   0.15,
+   0.45,
+   0.75
+  ],
+  "bbox": [
+   -65.0,
+   -4.0,
+   83.0,
+   -55.0,
+   27.0,
+   103.0
+  ]
+ },
+ {
+  "nome": "20_Roda_Impressa_Esq",
+  "grupo": "IMPRIMIR_RODAS",
+  "cor": [
+   0.95,
+   0.55,
+   0.1
+  ],
+  "bbox": [
+   -31.02,
+   29.98,
+   1.98,
+   31.02,
+   56.02,
+   64.02
+  ]
+ },
+ {
+  "nome": "20_Roda_Impressa_Dir",
+  "grupo": "IMPRIMIR_RODAS",
+  "cor": [
+   0.95,
+   0.55,
+   0.1
+  ],
+  "bbox": [
+   -31.02,
+   -56.02,
+   1.98,
+   31.02,
+   -29.98,
+   64.02
+  ]
+ },
+ {
+  "nome": "Motor_TT_Encoder_Esq",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.95,
+   0.8,
+   0.1
+  ],
+  "bbox": [
+   -67.01,
+   3.49,
+   14.5,
+   17.0,
+   36.0,
+   51.5
+  ]
+ },
+ {
+  "nome": "Motor_TT_Encoder_Dir",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.95,
+   0.8,
+   0.1
+  ],
+  "bbox": [
+   -67.01,
+   -36.0,
+   14.5,
+   17.0,
+   -3.49,
+   51.5
+  ]
+ },
+ {
+  "nome": "Roda_Amarela_Esq",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.98,
+   0.82,
+   0.1
+  ],
+  "bbox": [
+   -26.52,
+   31.98,
+   6.48,
+   26.52,
+   54.02,
+   59.52
+  ]
+ },
+ {
+  "nome": "Roda_Amarela_Dir",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.98,
+   0.82,
+   0.1
+  ],
+  "bbox": [
+   -26.52,
+   -54.02,
+   6.48,
+   26.52,
+   -31.98,
+   59.52
+  ]
+ },
+ {
+  "nome": "Pneu_Esq",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.08,
+   0.08,
+   0.08
+  ],
+  "bbox": [
+   -33.02,
+   29.98,
+   -0.02,
+   33.02,
+   56.02,
+   66.02
+  ]
+ },
+ {
+  "nome": "Pneu_Dir",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.08,
+   0.08,
+   0.08
+  ],
+  "bbox": [
+   -33.02,
+   -56.02,
+   -0.02,
+   33.02,
+   -29.98,
+   66.02
+  ]
+ },
+ {
+  "nome": "Sensor_Linha_Frente",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.1,
+   0.25,
+   0.6
+  ],
+  "bbox": [
+   52.0,
+   -39.0,
+   6.0,
+   70.0,
+   39.0,
+   11.6
+  ]
+ },
+ {
+  "nome": "Sensor_Linha_Tras",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.1,
+   0.25,
+   0.6
+  ],
+  "bbox": [
+   -70.0,
+   -39.0,
+   6.0,
+   -52.0,
+   39.0,
+   11.6
+  ]
+ },
+ {
+  "nome": "Eletroiman_P20_15",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.6,
+   0.6,
+   0.62
+  ],
+  "bbox": [
+   66.0,
+   -10.01,
+   4.99,
+   91.01,
+   10.01,
+   25.01
+  ]
+ },
+ {
+  "nome": "Microswitch_Esq",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.85,
+   0.15,
+   0.15
+  ],
+  "bbox": [
+   76.0,
+   22.0,
+   25.0,
+   92.0,
+   42.0,
+   35.0
+  ]
+ },
+ {
+  "nome": "Microswitch_Dir",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.85,
+   0.15,
+   0.15
+  ],
+  "bbox": [
+   76.0,
+   -42.0,
+   25.0,
+   92.0,
+   -22.0,
+   35.0
+  ]
+ },
+ {
+  "nome": "HC_SR04",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.2,
+   0.4,
+   0.8
+  ],
+  "bbox": [
+   54.4,
+   -22.5,
+   38.0,
+   76.01,
+   22.5,
+   58.0
+  ]
+ },
+ {
+  "nome": "Bateria_2S",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.2,
+   0.7,
+   0.3
+  ],
+  "bbox": [
+   -48.0,
+   -20.5,
+   55.0,
+   28.0,
+   20.5,
+   76.0
+  ]
+ },
+ {
+  "nome": "Pico4Drive",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.1,
+   0.45,
+   0.2
+  ],
+  "bbox": [
+   -46.5,
+   -27.5,
+   89.0,
+   30.5,
+   27.5,
+   107.6
+  ]
+ },
+ {
+  "nome": "Raspberry_Pi_Pico",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.1,
+   0.55,
+   0.25
+  ],
+  "bbox": [
+   -33.5,
+   -10.5,
+   107.6,
+   18.5,
+   10.5,
+   111.6
+  ]
+ },
+ {
+  "nome": "VS1838B",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "bbox": [
+   -63.0,
+   -2.51,
+   97.0,
+   -57.0,
+   2.51,
+   107.01
+  ]
+ },
+ {
+  "nome": "Esfera_Frente",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.8,
+   0.8,
+   0.85
+  ],
+  "bbox": [
+   33.62,
+   -6.38,
+   -0.04,
+   46.39,
+   6.38,
+   12.74
+  ]
+ },
+ {
+  "nome": "Esfera_Tras",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.8,
+   0.8,
+   0.85
+  ],
+  "bbox": [
+   -46.38,
+   -6.38,
+   -0.04,
+   -33.61,
+   6.38,
+   12.74
+  ]
+ },
+ {
+  "nome": "PISTA_Caixa",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.0,
+   0.55,
+   0.55
+  ],
+  "bbox": [
+   91.8,
+   -45.0,
+   -0.0,
+   151.8,
+   45.0,
+   65.0
+  ]
+ },
+ {
+  "nome": "PISTA_Caixa_Vizinha_1",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.0,
+   0.55,
+   0.55
+  ],
+  "bbox": [
+   91.8,
+   105.0,
+   -0.0,
+   151.8,
+   195.0,
+   65.0
+  ]
+ },
+ {
+  "nome": "PISTA_Caixa_Vizinha_2",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.0,
+   0.55,
+   0.55
+  ],
+  "bbox": [
+   91.8,
+   -195.0,
+   -0.0,
+   151.8,
+   -105.0,
+   65.0
+  ]
+ },
+ {
+  "nome": "PISTA_Chapa",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.75,
+   0.75,
+   0.78
+  ],
+  "bbox": [
+   91.0,
+   -40.0,
+   5.0,
+   91.8,
+   40.0,
+   25.0
+  ]
+ },
+ {
+  "nome": "PISTA_Armazem",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.55,
+   0.42,
+   0.3
+  ],
+  "bbox": [
+   81.8,
+   -305.0,
+   -0.0,
+   171.8,
+   305.0,
+   130.0
+  ]
+ },
+ {
+  "nome": "PISTA_Chao",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.97,
+   0.97,
+   0.97
+  ],
+  "bbox": [
+   -334.2,
+   -330.0,
+   -2.0,
+   191.8,
+   330.0,
+   -0.3
+  ]
+ },
+ {
+  "nome": "PISTA_Linhas",
+  "grupo": "REFERENCIAS_NAO_IMPRIMIR",
+  "cor": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "bbox": [
+   -86.2,
+   -330.0,
+   -0.3,
+   151.8,
+   330.0,
+   0.0
+  ]
+ }
+]
