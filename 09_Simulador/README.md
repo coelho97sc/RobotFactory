@@ -10,12 +10,12 @@ simulado: 100 s de prova correm em poucos segundos.
 ```
 cd 09_Simulador
 python sim/correr.py --n 20                 # 20 corridas com ruído diferente, resumo no fim
-python sim/correr.py --semente 3 --svg      # 1 corrida e desenho do percurso em resultados/
+python sim/correr.py --n 1 --semente 3 --svg   # 1 corrida e desenho do percurso em resultados/
 python sim/depurar.py 3                     # mostra cada ação do plano e onde o robô ficou
 python sim/varrer.py --n 20 "VEL_SEGUIR=0.7 KP=0.02"   # compara afinações com o config.py
 ```
 
-`--set` / argumentos `NOME=valor` mudam qualquer valor do `config.py` só nessa corrida.
+`--set NOME=valor` (no correr.py) ou `NOME=valor` (no depurar.py e varrer.py) mudam qualquer valor do `config.py` só nessa corrida.
 Os que começam por `SIM_` mudam o mundo, não o robô:
 - `SIM_ASSIM=0.15`: motores até ±15 % diferentes um do outro;
 - `SIM_BATERIA_MV=7000`: bateria mais fraca;

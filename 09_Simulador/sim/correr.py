@@ -148,10 +148,11 @@ def resumo(res):
 def svg(res, caminho):
     import pista
     sx = 0.5
-    W, H = 1680 * sx, (892 + 298) * sx
+    M = 40                      # margem em cima (título) e em baixo (caixas entregues)
+    W, H = 1680 * sx, (892 + 298) * sx + 2 * M
 
     def P(x, y):
-        return x * sx, (892 - y) * sx
+        return x * sx, (892 - y) * sx + M
     o = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d"><rect width="100%%" height="100%%" fill="white"/>' % (W, H)]
     for a, b in pista.LINHAS:
         (x1, y1), (x2, y2) = P(*a), P(*b)
@@ -166,7 +167,7 @@ def svg(res, caminho):
         cor = "#2a9d8f" if dest and dest.startswith("SAI") else "#e9c46a"
         o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s" stroke="#333" transform="rotate(%.1f %.1f %.1f)"/>' % (
             a - 30 * sx, b - 45 * sx, 60 * sx, 90 * sx, cor, -math.degrees(th), a, b))
-    o.append('<text x="10" y="20" font-family="sans-serif" font-size="14">Ronda 1 · semente %d · %d pontos · %s s · %s</text>' % (
+    o.append('<text x="10" y="26" font-family="sans-serif" font-size="14">Ronda 1 · semente %d · %d pontos · %s s · %s</text>' % (
         res["semente"], res["pontos"], res["tempo_s"], res["erro"] or "sem erros"))
     o.append("</svg>")
     with open(caminho, "w") as f:
