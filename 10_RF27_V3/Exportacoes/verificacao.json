@@ -1,0 +1,33 @@
+{
+ "colisoes": [],
+ "avisos": [],
+ "envelope_mm": {
+  "comprimento": 167.0,
+  "largura": 112.0,
+  "altura": 111.6,
+  "limite_regulamento": 300
+ },
+ "altura_minima_ao_chao_mm": 3.5,
+ "rotacao_com_caixa": {
+  "raio_caixa_mm": 157.6,
+  "pilar_mais_proximo_mm": 169.0,
+  "folga_mm": 11.4,
+  "raio_robo_sem_caixa_mm": 101.1
+ },
+ "geometria": {
+  "eixo_a_face_iman_mm": 91,
+  "sensor_frente_x_mm": 61,
+  "sensor_tras_x_mm": -61,
+  "centro_iman_z_mm": 15,
+  "chapa_caixa_z_mm": [
+   5,
+   25
+  ]
+ },
+ "pecas": {
+  "imprimir": 18,
+  "rodas": 2,
+  "referencias": 25
+ },
+ "plastico_estimado_g": 119
+}
